@@ -1,0 +1,75 @@
+.header {
+  padding: 20px 20px 0;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  width: 100%;
+  max-width: 335px;
+  min-height: 50px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  background-color: #121212;
+}
+
+.nav {
+  margin-right: auto;
+}
+
+.header .logo {
+  display: block;
+
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* На мобільному приховуємо повну навігацію та кнопку Sign up */
+.nav-list,
+.header-sign-up {
+  display: none;
+}
+
+.header-camera-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 32px;
+  height: 32px;
+
+  border-radius: 50%;
+  color: #bea69e;
+  background-color: #1d1d1d;
+}
+
+.header-camera-icon {
+  display: block;
+}
+
+.menu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  width: 32px;
+  height: 22px;
+  padding: 0;
+
+  border: none;
+  color: #ffffff;
+  background-color: transparent;
+}
+
+.menu-toggle-icon {
+  display: block;
+}
