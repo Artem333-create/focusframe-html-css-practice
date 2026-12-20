@@ -71,3 +71,15 @@ address {
 /* Планшет: @media screen and (min-width: 768px) { ... } */
 /* Десктоп: @media screen and (min-width: 1280px) { ... } */
 /* Широкий десктоп: @media screen and (min-width: 1440px) { ... } */
+
+/* Спільні заголовки — мобільна версія */
+.section-title {
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.14;
+  letter-spacing: -0.04em;
+}
+
+.title-accent {
+  color: #bea69e;
+}
