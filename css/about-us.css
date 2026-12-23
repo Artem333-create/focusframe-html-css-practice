@@ -1,6 +1,24 @@
-/* Секція About Us: заголовок, камера та два абзаци. */
-/* TODO: додай стилі класів із відповідного блоку index.html. */
-/* Базові стилі — мобільна версія. */
-/* Планшет: @media screen and (min-width: 768px) { ... } */
-/* Десктоп: @media screen and (min-width: 1280px) { ... } */
-/* Широкий десктоп: @media screen and (min-width: 1440px) { ... } */
+.about-us-content,
+.about-us-description {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-us-content {
+  gap: 40px;
+}
+
+.about-us-image {
+  width: 100%;
+  height: 209px;
+  border-radius: 100px;
+  object-fit: cover;
+}
+
+.about-us-description {
+  gap: 20px;
+}
+
+.about-us-text {
+  letter-spacing: -0.02em;
+}

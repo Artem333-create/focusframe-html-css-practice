@@ -1,8 +1,17 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: 'DM Sans', sans-serif;
-  font-weight: 400;
-  color: #ffffff;
+  margin: 0;
   background-color: #121212;
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.29;
+  overflow-wrap: break-word;
 }
 
 h1,
@@ -47,6 +56,15 @@ address {
   font-style: normal;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid #bea69e;
+  outline-offset: 4px;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -66,14 +84,12 @@ address {
   padding: 0 20px;
 }
 
-/* TODO: .container, .section і спільні заголовки за макетом. */
-/* Mobile First: базові стилі — для мобільного екрана. */
-/* Планшет: @media screen and (min-width: 768px) { ... } */
-/* Десктоп: @media screen and (min-width: 1280px) { ... } */
-/* Широкий десктоп: @media screen and (min-width: 1440px) { ... } */
+.section {
+  padding: 40px 0;
+}
 
-/* Спільні заголовки — мобільна версія */
 .section-title {
+  margin-bottom: 40px;
   font-weight: 500;
   font-size: 28px;
   line-height: 1.14;
@@ -82,4 +98,12 @@ address {
 
 .title-accent {
   color: #bea69e;
+}
+
+.logo {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1;
+  white-space: nowrap;
 }

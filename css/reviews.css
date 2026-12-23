@@ -1,6 +1,67 @@
-/* Секція Reviews: дві картки відгуків. */
-/* TODO: додай стилі класів із відповідного блоку index.html. */
-/* Базові стилі — мобільна версія. */
-/* Планшет: @media screen and (min-width: 768px) { ... } */
-/* Десктоп: @media screen and (min-width: 1280px) { ... } */
-/* Широкий десктоп: @media screen and (min-width: 1440px) { ... } */
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reviews-item {
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+}
+
+.reviews-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-bottom: 20px;
+}
+
+.reviews-avatar {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviews-person {
+  flex: 1;
+  min-width: 0;
+}
+
+.reviews-name {
+  margin-bottom: 4px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.reviews-role {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  line-height: 1.33;
+}
+
+.reviews-rating {
+  display: flex;
+  flex-basis: calc(100% - 66px);
+  gap: 4px;
+  margin-left: 66px;
+}
+
+.reviews-star {
+  display: block;
+  flex-shrink: 0;
+  color: #bea69e;
+}
+
+.reviews-star-empty {
+  color: #414141;
+}
+
+.reviews-text {
+  letter-spacing: -0.02em;
+}

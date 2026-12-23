@@ -1,6 +1,72 @@
-/* Секція Our Courses: опис і три картки курсів. */
-/* TODO: додай стилі класів із відповідного блоку index.html. */
-/* Базові стилі — мобільна версія. */
-/* Планшет: @media screen and (min-width: 768px) { ... } */
-/* Десктоп: @media screen and (min-width: 1280px) { ... } */
-/* Широкий десктоп: @media screen and (min-width: 1440px) { ... } */
+.our-courses-header {
+  margin-bottom: 40px;
+}
+
+.our-courses-title {
+  margin-bottom: 20px;
+}
+
+.our-courses-description {
+  letter-spacing: -0.02em;
+}
+
+.our-courses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.our-courses-item {
+  display: flex;
+  flex-direction: column;
+  min-height: 398px;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  background: linear-gradient(180deg, #060707 0%, #1d1d1d 100%);
+}
+
+.our-courses-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.our-courses-number {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 16px;
+}
+
+.our-courses-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #1d1d1d;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.our-courses-link:hover {
+  background-color: #bea69e;
+  color: #121212;
+}
+
+.our-courses-subtitle {
+  max-width: 220px;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.14;
+  letter-spacing: -0.04em;
+}
+
+.our-courses-text {
+  margin-top: auto;
+  padding-top: 40px;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: -0.02em;
+}

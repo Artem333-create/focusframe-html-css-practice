@@ -1,6 +1,116 @@
-/* Головний екран: заголовок, опис, студенти, відгуки та фотограф. */
-/* TODO: додай стилі класів із відповідного блоку index.html. */
-/* Базові стилі — мобільна версія. */
-/* Планшет: @media screen and (min-width: 768px) { ... } */
-/* Десктоп: @media screen and (min-width: 1280px) { ... } */
-/* Широкий десктоп: @media screen and (min-width: 1440px) { ... } */
+.hero {
+  padding: 20px 0 40px;
+}
+
+.hero-content {
+  padding: 40px 20px 0;
+  overflow: hidden;
+  border-radius: 30px;
+  background-color: #1d1d1d;
+}
+
+.hero-title {
+  margin-bottom: 20px;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.hero-title-accent {
+  color: #bea69e;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hero-text {
+  letter-spacing: -0.02em;
+}
+
+.hero-details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 12px;
+  margin-top: 40px;
+}
+
+.hero-students-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  width: 116px;
+}
+
+.hero-students-list {
+  display: flex;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.hero-students-item + .hero-students-item {
+  margin-left: -12px;
+}
+
+.hero-student-image {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #1d1d1d;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.hero-students-text {
+  max-width: 78px;
+  font-size: 12px;
+  line-height: 1.33;
+}
+
+.hero-arrow-icon {
+  flex-shrink: 0;
+  margin-left: 4px;
+}
+
+.hero-reviews-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #bea69e;
+  color: #121212;
+}
+
+.hero-reviews-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hero-reviews-label {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+}
+
+.hero-reviews-count {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 259px;
+  height: 314px;
+  margin: 40px auto 0;
+  object-fit: contain;
+}

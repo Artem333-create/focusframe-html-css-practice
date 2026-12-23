@@ -1,6 +1,119 @@
-/* Футер: контакти, соцмережі, навігація та підписка. */
-/* TODO: додай стилі класів із відповідного блоку index.html. */
-/* Базові стилі — мобільна версія. */
-/* Планшет: @media screen and (min-width: 768px) { ... } */
-/* Десктоп: @media screen and (min-width: 1280px) { ... } */
-/* Широкий десктоп: @media screen and (min-width: 1440px) { ... } */
+.footer {
+  margin-top: 40px;
+  padding: 40px 0 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-info {
+  flex-basis: 100%;
+}
+
+.footer-logo {
+  margin-bottom: 16px;
+}
+
+.footer-phone {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.footer-socials,
+.footer-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-socials {
+  max-width: 100%;
+}
+
+.footer-nav {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-social-link,
+.footer-nav-link {
+  text-transform: uppercase;
+}
+
+.footer-social-link:hover,
+.footer-nav-link:hover,
+.footer-phone:hover,
+.footer-legal-link:hover {
+  color: #bea69e;
+}
+
+.footer-form {
+  display: flex;
+  flex-basis: 100%;
+  gap: 8px;
+}
+
+.footer-form-label {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-form-input {
+  width: 100%;
+  height: 60px;
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #121212;
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+.footer-form-input::placeholder {
+  color: #777777;
+  opacity: 1;
+}
+
+.footer-form-button {
+  flex-shrink: 0;
+  width: 60px;
+  min-height: 60px;
+  padding: 0;
+  border: none;
+  border-radius: 12px;
+  background-color: #1d1d1d;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+.footer-form-button:hover {
+  background-color: #bea69e;
+  color: #121212;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 40px;
+  font-size: 12px;
+  line-height: 1.33;
+}
+
+.footer-legal-list,
+.footer-copyright {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-legal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
