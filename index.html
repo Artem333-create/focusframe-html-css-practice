@@ -8,6 +8,7 @@
       content="Focus.Frame photography school: courses, mentors, and student reviews."
     />
     <title>Focus.Frame</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -20,14 +21,21 @@
     />
     <link rel="stylesheet" href="./css/main.css" />
   </head>
+
   <body>
     <!-- Header -->
     <header class="header" id="header">
       <div class="container header-container">
         <nav class="nav" aria-label="Main navigation">
-          <a class="logo" href="./index.html" aria-label="Focus.Frame home"
-            >Focus.Frame</a
-          >
+          <a class="logo" href="./index.html" aria-label="Focus.Frame home">
+            <img
+              src="./images/logo.svg"
+              alt="Focus.Frame"
+              width="127"
+              height="20"
+            />
+          </a>
+
           <ul class="nav-list">
             <li class="nav-item">
               <a class="nav-link" href="#about-us">About us</a>
@@ -46,22 +54,23 @@
             </li>
           </ul>
         </nav>
+
         <a class="header-sign-up" href="#sign-up">Sign up</a>
+
         <a
           class="header-camera-link"
           href="#sign-up"
           aria-label="Sign up for a photography course"
         >
-          <svg
+          <img
             class="header-camera-icon"
+            src="./images/camera-icon.svg"
+            alt=""
             width="16"
             height="16"
-            aria-hidden="true"
-          >
-            <use href="./images/icons.svg#icon-camera"></use>
-          </svg>
+          />
         </a>
-        <!-- Кнопку відкриття меню потрібно підключити до JavaScript. -->
+
         <button
           class="menu-toggle"
           type="button"
@@ -90,11 +99,13 @@
                 Discover the magic of
                 <em class="hero-title-accent">photography</em> in our school
               </h1>
+
               <p class="hero-text">
                 Our photography school offers an unforgettable journey, where
                 you can learn the basics of composition, master technical
                 skills, translate your unique ideas.
               </p>
+
               <div class="hero-details">
                 <a class="hero-students-link" href="#reviews">
                   <ul class="hero-students-list" aria-label="Our students">
@@ -111,6 +122,7 @@
                         height="44"
                       />
                     </li>
+
                     <li class="hero-students-item">
                       <img
                         class="hero-student-image"
@@ -124,6 +136,7 @@
                         height="44"
                       />
                     </li>
+
                     <li class="hero-students-item">
                       <img
                         class="hero-student-image"
@@ -138,7 +151,9 @@
                       />
                     </li>
                   </ul>
+
                   <span class="hero-students-text">Our happy students</span>
+
                   <img
                     class="hero-arrow-icon"
                     src="./images/arrow-right.svg"
@@ -147,19 +162,25 @@
                     height="9"
                   />
                 </a>
+
                 <a class="hero-reviews-link" href="#reviews">
-                  <span class="hero-star"
-                    ><svg width="20" height="20" aria-hidden="true">
-                      <use href="./images/icons.svg#icon-star"></use></svg
-                  ></span>
-                  <span class="hero-reviews-info"
-                    ><span class="hero-reviews-label">Reviews</span
-                    ><span class="hero-reviews-count">+1500</span></span
-                  >
+                  <span class="hero-star">
+                    <img
+                      src="./images/star-outline.svg"
+                      alt=""
+                      width="20"
+                      height="20"
+                    />
+                  </span>
+
+                  <span class="hero-reviews-info">
+                    <span class="hero-reviews-label">Reviews</span>
+                    <span class="hero-reviews-count">+1500</span>
+                  </span>
                 </a>
               </div>
             </div>
-            <!-- Заміни placeholder.svg фотографією фотографа з макета. -->
+
             <img
               class="hero-image"
               src="./images/hero-mobile.png"
@@ -180,6 +201,7 @@
         <h2 class="sr-only" id="advertisement-title">
           Develop your photography skills
         </h2>
+
         <div class="advertisement-wrapper">
           <p class="advertisement-text">
             <span class="advertisement-accent">Master</span> your photography
@@ -198,16 +220,21 @@
           <h2 class="section-title about-us-title" id="about-us-title">
             About <span class="title-accent">Us</span>
           </h2>
+
           <div class="about-us-content">
-            <!-- Заміни placeholder.svg зображенням камери з About Us. -->
             <img
               class="about-us-image"
-              src="./images/placeholder.svg"
+              src="./images/about-mobile.png"
+              srcset="
+                ./images/about-mobile.png    1x,
+                ./images/about-mobile@2x.png 2x
+              "
               alt="Camera with a large lens"
-              width="488"
-              height="260"
+              width="335"
+              height="209"
               loading="lazy"
             />
+
             <div class="about-us-description">
               <p class="about-us-text">
                 Our photography school is designed to teach you everything you
@@ -219,6 +246,7 @@
                 also to inspire you to develop and express your unique
                 creativity.
               </p>
+
               <p class="about-us-text">
                 Our courses cover a wide range of topics, from the basics of
                 photography and equipment use to professional image processing
@@ -242,6 +270,7 @@
             <h2 class="section-title our-courses-title" id="our-courses-title">
               Our <span class="title-accent">Courses</span>
             </h2>
+
             <p class="our-courses-description">
               At our photography school, we offer a variety of courses that
               cover all aspects of this fascinating art. Regardless of your
@@ -249,61 +278,82 @@
               goals.
             </p>
           </div>
+
           <ol class="our-courses-list">
             <li class="our-courses-item">
               <div class="our-courses-top">
-                <span class="our-courses-number" aria-hidden="true">01</span
-                ><a
+                <span class="our-courses-number" aria-hidden="true">01</span>
+
+                <a
                   class="our-courses-link"
                   href="#sign-up"
                   aria-label="Sign up for Basics of photography"
-                  ><svg width="20" height="20" aria-hidden="true">
-                    <use
-                      href="./images/icons.svg#icon-arrow-up-right"
-                    ></use></svg
-                ></a>
+                >
+                  <img
+                    src="./images/arrow-up-right.svg"
+                    alt=""
+                    width="20"
+                    height="20"
+                  />
+                </a>
               </div>
+
               <h3 class="our-courses-subtitle">Basics of photography</h3>
+
               <p class="our-courses-text">
                 During this course, you will be able to familiarize yourself
                 with different types of cameras, learn the basics of
                 composition.
               </p>
             </li>
+
             <li class="our-courses-item">
               <div class="our-courses-top">
-                <span class="our-courses-number" aria-hidden="true">02</span
-                ><a
+                <span class="our-courses-number" aria-hidden="true">02</span>
+
+                <a
                   class="our-courses-link"
                   href="#sign-up"
                   aria-label="Sign up for Landscape photography"
-                  ><svg width="20" height="20" aria-hidden="true">
-                    <use
-                      href="./images/icons.svg#icon-arrow-up-right"
-                    ></use></svg
-                ></a>
+                >
+                  <img
+                    src="./images/arrow-up-right.svg"
+                    alt=""
+                    width="20"
+                    height="20"
+                  />
+                </a>
               </div>
+
               <h3 class="our-courses-subtitle">Landscape photography</h3>
+
               <p class="our-courses-text">
                 In this course, you'll learn how to choose the right angles,
                 frame landscapes, and create depth and perspective in your
                 images.
               </p>
             </li>
+
             <li class="our-courses-item">
               <div class="our-courses-top">
-                <span class="our-courses-number" aria-hidden="true">03</span
-                ><a
+                <span class="our-courses-number" aria-hidden="true">03</span>
+
+                <a
                   class="our-courses-link"
                   href="#sign-up"
                   aria-label="Sign up for Portrait photography"
-                  ><svg width="20" height="20" aria-hidden="true">
-                    <use
-                      href="./images/icons.svg#icon-arrow-up-right"
-                    ></use></svg
-                ></a>
+                >
+                  <img
+                    src="./images/arrow-up-right.svg"
+                    alt=""
+                    width="20"
+                    height="20"
+                  />
+                </a>
               </div>
+
               <h3 class="our-courses-subtitle">Portrait photography</h3>
+
               <p class="our-courses-text">
                 During this course, you will learn to choose the right lighting,
                 reproduce the mood and expressions on the faces of the models.
@@ -323,53 +373,76 @@
           <h2 class="section-title our-mentors-title" id="our-mentors-title">
             Our <span class="title-accent">Mentors</span>
           </h2>
-          <!-- Заміни чотири placeholder.svg портретами менторів із макета. -->
+
           <ul class="our-mentors-list">
             <li class="our-mentors-item">
               <img
                 class="our-mentors-image"
-                src="./images/placeholder.svg"
+                src="./images/mentor-emilia.png"
+                srcset="
+                  ./images/mentor-emilia.png    1x,
+                  ./images/mentor-emilia@2x.png 2x
+                "
                 alt="Emilia Smith"
                 width="180"
                 height="180"
                 loading="lazy"
               />
+
               <h3 class="our-mentors-name">Emilia Smith</h3>
               <p class="our-mentors-experience">1.5 years of experience</p>
             </li>
+
             <li class="our-mentors-item">
               <img
                 class="our-mentors-image"
-                src="./images/placeholder.svg"
+                src="./images/mentor-alex.png"
+                srcset="
+                  ./images/mentor-alex.png    1x,
+                  ./images/mentor-alex@2x.png 2x
+                "
                 alt="Alex Lebedev"
                 width="180"
                 height="180"
                 loading="lazy"
               />
+
               <h3 class="our-mentors-name">Alex Lebedev</h3>
               <p class="our-mentors-experience">3.5 years of experience</p>
             </li>
+
             <li class="our-mentors-item">
               <img
                 class="our-mentors-image"
-                src="./images/placeholder.svg"
+                src="./images/mentor-mia.png"
+                srcset="
+                  ./images/mentor-mia.png    1x,
+                  ./images/mentor-mia@2x.png 2x
+                "
                 alt="Mia Dubrovska"
                 width="180"
                 height="180"
                 loading="lazy"
               />
+
               <h3 class="our-mentors-name">Mia Dubrovska</h3>
               <p class="our-mentors-experience">2.0 years of experience</p>
             </li>
+
             <li class="our-mentors-item">
               <img
                 class="our-mentors-image"
-                src="./images/placeholder.svg"
+                src="./images/mentor-eliot.png"
+                srcset="
+                  ./images/mentor-eliot.png    1x,
+                  ./images/mentor-eliot@2x.png 2x
+                "
                 alt="Eliot Kovalev"
                 width="180"
                 height="180"
                 loading="lazy"
               />
+
               <h3 class="our-mentors-name">Eliot Kovalev</h3>
               <p class="our-mentors-experience">4.0 years of experience</p>
             </li>
@@ -388,15 +461,17 @@
             <h2 class="section-title sign-up-title" id="sign-up-title">
               Sign <span class="title-accent">Up</span>
             </h2>
+
             <p class="sign-up-text">
               Please use the form below to contact us. Enter your name, email,
               and message and we'll get back to you shortly.
             </p>
-            <!-- Каркас форми: обробку надсилання потрібно додати окремо. -->
+
             <form class="sign-up-form">
-              <label class="sign-up-label" for="user-name"
-                ><span class="sr-only">Your name</span
-                ><input
+              <label class="sign-up-label" for="user-name">
+                <span class="sr-only">Your name</span>
+
+                <input
                   class="sign-up-input"
                   id="user-name"
                   name="user-name"
@@ -404,10 +479,13 @@
                   placeholder="Enter your name"
                   autocomplete="name"
                   required
-              /></label>
-              <label class="sign-up-label" for="user-email"
-                ><span class="sr-only">Your email</span
-                ><input
+                />
+              </label>
+
+              <label class="sign-up-label" for="user-email">
+                <span class="sr-only">Your email</span>
+
+                <input
                   class="sign-up-input"
                   id="user-email"
                   name="user-email"
@@ -415,10 +493,13 @@
                   placeholder="Enter your email"
                   autocomplete="email"
                   required
-              /></label>
-              <label class="sign-up-label" for="user-message"
-                ><span class="sr-only">Your message</span
-                ><textarea
+                />
+              </label>
+
+              <label class="sign-up-label" for="user-message">
+                <span class="sr-only">Your message</span>
+
+                <textarea
                   class="sign-up-textarea"
                   id="user-message"
                   name="user-message"
@@ -426,31 +507,43 @@
                   rows="5"
                 ></textarea>
               </label>
+
               <button class="sign-up-button" type="button">Send</button>
+
               <p class="sign-up-policy">
-                By clicking on “Send” button, you agree to our
-                <a class="sign-up-policy-link" href="#privacy-policy"
-                  >Privacy Policy</a
+                By clicking on "Send" button, you agree to our
+                <a class="sign-up-policy-link" href="#privacy-policy">
+                  Privacy Policy</a
                 >, and allow Promodo to use this information for marketing
                 purposes.
               </p>
             </form>
           </div>
+
           <div class="sign-up-images" aria-hidden="true">
             <img
               class="sign-up-lens-image"
-              src="./images/placeholder.svg"
+              src="./images/isabella-mendes-lRgkUlxJCkA-unsplash%201.png"
+              srcset="
+                ./images/isabella-mendes-lRgkUlxJCkA-unsplash%201.png    1x,
+                ./images/isabella-mendes-lRgkUlxJCkA-unsplash%201@2x.png 2x
+              "
               alt=""
-              width="163"
-              height="154"
+              width="215"
+              height="214"
               loading="lazy"
             />
+
             <img
               class="sign-up-camera-image"
-              src="./images/placeholder.svg"
+              src="./images/video-entry-product%201.png"
+              srcset="
+                ./images/video-entry-product%201.png    1x,
+                ./images/video-entry-product%201@2x.png 2x
+              "
               alt=""
-              width="240"
-              height="296"
+              width="254"
+              height="313"
               loading="lazy"
             />
           </div>
@@ -467,68 +560,71 @@
           <h2 class="section-title reviews-title" id="reviews-title">
             Reviews
           </h2>
+
           <ul class="reviews-list">
             <li class="reviews-item">
               <div class="reviews-header">
                 <img
                   class="reviews-avatar"
-                  src="./images/placeholder.svg"
+                  src="./images/review-abraham.png"
+                  srcset="
+                    ./images/review-abraham.png    1x,
+                    ./images/review-abraham@2x.png 2x
+                  "
                   alt="Abraham Baker"
                   width="56"
                   height="56"
                   loading="lazy"
                 />
+
                 <div class="reviews-person">
                   <h3 class="reviews-name">Abraham Baker</h3>
                   <p class="reviews-role">Student</p>
                 </div>
+
                 <div
                   class="reviews-rating"
                   role="img"
                   aria-label="4 out of 5 stars"
                 >
-                  <svg
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star reviews-star-empty"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
+                    src="./images/star-empty.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
                 </div>
               </div>
+
               <p class="reviews-text">
                 I am very pleased that I decided to enroll in photography
                 school. The teachers turned out to be very talented and
@@ -537,67 +633,67 @@
                 discover my own style.
               </p>
             </li>
+
             <li class="reviews-item">
               <div class="reviews-header">
                 <img
                   class="reviews-avatar"
-                  src="./images/placeholder.svg"
+                  src="./images/user.png"
+                  srcset="./images/user.png 1x, ./images/user@2x.png 2x"
                   alt="Amanda Lowery"
                   width="56"
                   height="56"
                   loading="lazy"
                 />
+
                 <div class="reviews-person">
                   <h3 class="reviews-name">Amanda Lowery</h3>
                   <p class="reviews-role">Student</p>
                 </div>
+
                 <div
                   class="reviews-rating"
                   role="img"
                   aria-label="4 out of 5 stars"
                 >
-                  <svg
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
-                  <svg
+                    src="./images/star-filled.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <img
                     class="reviews-star reviews-star-empty"
-                    width="20"
-                    height="20"
-                    aria-hidden="true"
-                  >
-                    <use href="./images/icons.svg#icon-star"></use>
-                  </svg>
+                    src="./images/star-empty.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
                 </div>
               </div>
+
               <p class="reviews-text">
                 The courses at the photography school exceeded all my
                 expectations. I gained not only technical knowledge, but also
@@ -616,16 +712,26 @@
       <div class="container">
         <div class="footer-top">
           <div class="footer-info">
-            <a class="logo footer-logo" href="./index.html">Focus.Frame</a>
+            <a class="logo footer-logo" href="./index.html">
+              <img
+                src="./images/logo.svg"
+                alt="Focus.Frame"
+                width="127"
+                height="20"
+              />
+            </a>
+
             <address class="footer-address">
-              <a class="footer-phone" href="tel:+380665438912"
-                >+38 066 543 8912</a
-              >
+              <a class="footer-phone" href="tel:+380665438912">
+                +38 066 543 8912
+              </a>
+
               <p class="footer-address-text">
                 1678 S. Pioneer Road Salt Lake City UT 84104
               </p>
             </address>
           </div>
+
           <ul class="footer-socials" aria-label="Social networks">
             <li>
               <a
@@ -633,8 +739,9 @@
                 href="https://www.instagram.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Instagram</a
               >
+                Instagram
+              </a>
             </li>
             <li>
               <a
@@ -642,8 +749,9 @@
                 href="https://www.facebook.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Facebook</a
               >
+                Facebook
+              </a>
             </li>
             <li>
               <a
@@ -651,27 +759,37 @@
                 href="https://www.youtube.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                >YouTube</a
               >
+                YouTube
+              </a>
             </li>
           </ul>
+
           <nav class="footer-nav" aria-label="Footer navigation">
             <ul class="footer-nav-list">
-              <li><a class="footer-nav-link" href="#about-us">About us</a></li>
+              <li>
+                <a class="footer-nav-link" href="#about-us">About us</a>
+              </li>
               <li>
                 <a class="footer-nav-link" href="#our-courses">Our courses</a>
               </li>
               <li>
                 <a class="footer-nav-link" href="#our-mentors">Our mentors</a>
               </li>
-              <li><a class="footer-nav-link" href="#reviews">Reviews</a></li>
-              <li><a class="footer-nav-link" href="#contacts">Contacts</a></li>
+              <li>
+                <a class="footer-nav-link" href="#reviews">Reviews</a>
+              </li>
+              <li>
+                <a class="footer-nav-link" href="#contacts">Contacts</a>
+              </li>
             </ul>
           </nav>
+
           <form class="footer-form">
-            <label class="footer-form-label" for="subscribe-email"
-              ><span class="sr-only">Your email for subscription</span
-              ><input
+            <label class="footer-form-label" for="subscribe-email">
+              <span class="sr-only">Your email for subscription</span>
+
+              <input
                 class="footer-form-input"
                 id="subscribe-email"
                 name="subscribe-email"
@@ -679,30 +797,35 @@
                 placeholder="Enter your email"
                 autocomplete="email"
                 required
-            /></label>
+              />
+            </label>
+
             <button class="footer-form-button" type="button">Go</button>
           </form>
         </div>
+
         <div class="footer-bottom">
-          <!-- Коли з'являться сторінки документів, заміни посилання їхніми адресами. -->
           <ul class="footer-legal-list">
             <li>
               <a
                 class="footer-legal-link"
                 id="privacy-policy"
                 href="#privacy-policy"
-                >Privacy Policy</a
               >
+                Privacy Policy
+              </a>
             </li>
             <li>
               <a
                 class="footer-legal-link"
                 id="public-offer"
                 href="#public-offer"
-                >Public Offering Agreement</a
               >
+                Public Offering Agreement
+              </a>
             </li>
           </ul>
+
           <p class="footer-copyright">
             2024 Focus Frame<br />© All rights reserved
           </p>
@@ -710,8 +833,7 @@
       </div>
     </footer>
 
-    <!-- Mobile menu: окрема розмітка після футера, як у домашці. -->
-    <!-- Для відкриття прибери hidden; керування меню потрібно додати в JavaScript. -->
+    <!-- Mobile menu -->
     <div
       class="mobile-menu"
       id="mobile-menu"
@@ -722,28 +844,38 @@
     >
       <div class="mobile-menu-panel">
         <button class="mobile-menu-close" type="button" aria-label="Close menu">
-          <svg width="32" height="32" aria-hidden="true">
-            <use href="./images/icons.svg#icon-close"></use>
-          </svg>
+          <img src="./images/close.svg" alt="" width="32" height="32" />
         </button>
+
         <nav class="mobile-menu-nav" aria-label="Mobile navigation">
           <ul class="mobile-menu-list">
-            <li><a class="mobile-menu-link" href="#about-us">About us</a></li>
+            <li>
+              <a class="mobile-menu-link" href="#about-us">About us</a>
+            </li>
             <li>
               <a class="mobile-menu-link" href="#our-courses">Our courses</a>
             </li>
             <li>
               <a class="mobile-menu-link" href="#our-mentors">Our mentors</a>
             </li>
-            <li><a class="mobile-menu-link" href="#reviews">Reviews</a></li>
-            <li><a class="mobile-menu-link" href="#contacts">Contacts</a></li>
+            <li>
+              <a class="mobile-menu-link" href="#reviews">Reviews</a>
+            </li>
+            <li>
+              <a class="mobile-menu-link" href="#contacts">Contacts</a>
+            </li>
           </ul>
         </nav>
+
         <img
           class="mobile-menu-image"
-          src="./images/placeholder.svg"
+          src="./images/Rectangle%206.png"
+          srcset="
+            ./images/Rectangle%206.png    1x,
+            ./images/Rectangle%206@2x.png 2x
+          "
           alt=""
-          width="329"
+          width="218"
           height="329"
           loading="lazy"
         />

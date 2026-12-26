@@ -15,6 +15,7 @@
 }
 
 .footer-logo {
+  display: block;
   margin-bottom: 16px;
 }
 
@@ -55,6 +56,7 @@
   display: flex;
   flex-basis: 100%;
   gap: 8px;
+  margin-top: 35px;
 }
 
 .footer-form-label {
@@ -88,7 +90,8 @@
   border-radius: 12px;
   background-color: #1d1d1d;
   color: #ffffff;
-  font-size: 16px;
+  font-size: 20px;
+  line-height: 1.2;
 }
 
 .footer-form-button:hover {
@@ -106,14 +109,21 @@
   line-height: 1.33;
 }
 
-.footer-legal-list,
-.footer-copyright {
-  flex: 1;
-  min-width: 0;
-}
-
 .footer-legal-list {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  min-width: 0;
+  gap: 0;
+}
+
+.footer-copyright {
+  flex-shrink: 0;
+}
+
+.sign-up-textarea {
+  resize: none;
+}
+
+.sign-up-policy {
+  margin-top: 12px;
 }
