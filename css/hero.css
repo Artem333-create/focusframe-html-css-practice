@@ -1,5 +1,5 @@
 .hero {
-  padding: 20px 0 40px;
+  padding: 20px 0 80px;
 }
 
 .hero-content {
@@ -24,15 +24,17 @@
 }
 
 .hero-text {
+  font-size: 14px;
+  line-height: 18px;
   letter-spacing: -0.02em;
 }
 
 .hero-details {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 40px;
   margin-top: 40px;
 }
 
@@ -41,13 +43,13 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 4px;
-  width: 116px;
+  width: 108px;
 }
 
 .hero-students-list {
   display: flex;
   width: 100%;
-  margin-bottom: 8px;
+  margin-bottom: 0;
 }
 
 .hero-students-item + .hero-students-item {
@@ -63,14 +65,15 @@
 }
 
 .hero-students-text {
-  max-width: 78px;
-  font-size: 12px;
-  line-height: 1.33;
+  max-width: 67px;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.04em;
 }
 
 .hero-arrow-icon {
   flex-shrink: 0;
-  margin-left: 4px;
+  margin-left: 0;
 }
 
 .hero-reviews-link {
@@ -99,7 +102,8 @@
 
 .hero-reviews-label {
   color: rgba(255, 255, 255, 0.5);
-  font-size: 12px;
+  font-size: 14px;
+  line-height: 18px;
 }
 
 .hero-reviews-count {
@@ -110,7 +114,7 @@
 .hero-image {
   width: 100%;
   max-width: 259px;
-  height: 314px;
-  margin: 40px auto 0;
+  height: auto;
+  margin: 34px auto 0;
   object-fit: contain;
 }

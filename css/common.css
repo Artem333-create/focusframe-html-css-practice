@@ -5,12 +5,12 @@
 }
 
 body {
-  background-image: url('../images/grid-mobile.svg');
-  background-repeat: repeat-y;
-  background-position: center top;
-  background-size: 375px auto;
   margin: 0;
   background-color: #121212;
+  background-image: url('../images/grid-mobile.svg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 375px auto;
   color: #ffffff;
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;

@@ -119,11 +119,3 @@
 .footer-copyright {
   flex-shrink: 0;
 }
-
-.sign-up-textarea {
-  resize: none;
-}
-
-.sign-up-policy {
-  margin-top: 12px;
-}

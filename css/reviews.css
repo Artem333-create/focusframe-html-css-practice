@@ -65,3 +65,7 @@
 .reviews-text {
   letter-spacing: -0.02em;
 }
+
+.reviews-list > .reviews-item:nth-child(2) {
+  display: none;
+}
