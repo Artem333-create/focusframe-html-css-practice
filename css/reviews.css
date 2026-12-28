@@ -69,3 +69,61 @@
 .reviews-list > .reviews-item:nth-child(2) {
   display: none;
 }
+
+.reviews-avatar-tablet {
+  display: none;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .reviews-avatar-mobile {
+    display: none;
+  }
+
+  .reviews-avatar-tablet {
+    display: block;
+  }
+
+  .reviews-list {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .reviews-item {
+    padding: 19px;
+  }
+
+  .reviews-header {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+
+  .reviews-name {
+    line-height: 28px;
+    letter-spacing: 0;
+  }
+
+  .reviews-role {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: -0.02em;
+  }
+
+  .reviews-rating {
+    flex-basis: auto;
+    flex-shrink: 0;
+    align-self: flex-start;
+    margin-left: auto;
+  }
+
+  .reviews-star {
+    width: 20px;
+    height: 20px;
+  }
+
+  .reviews-text {
+    font-size: 16px;
+    line-height: 20px;
+  }
+}

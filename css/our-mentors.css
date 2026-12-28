@@ -31,3 +31,43 @@
   line-height: 1.33;
   letter-spacing: -0.02em;
 }
+
+.our-mentors-image-tablet {
+  display: none;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .our-mentors-image-mobile {
+    display: none;
+  }
+
+  .our-mentors-image-tablet {
+    display: block;
+  }
+
+  .our-mentors-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 93px 100px;
+    max-width: 488px;
+    margin: 0 auto;
+  }
+
+  .our-mentors-item {
+    flex-basis: calc((100% - 100px) / 2);
+  }
+
+  .our-mentors-name {
+    font-size: 28px;
+    line-height: 32px;
+    letter-spacing: 0;
+  }
+
+  .our-mentors-experience {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}

@@ -111,3 +111,31 @@ address {
   line-height: 1;
   white-space: nowrap;
 }
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  body {
+    background-image: image-set(
+      url('../images/tablet/grid-top.png') 1x,
+      url('../images/tablet/grid-top@2x.png') 2x
+    );
+    background-size: 768px 1120px;
+  }
+
+  .container {
+    max-width: 768px;
+    padding: 0 32px;
+  }
+
+  .section {
+    padding: 0;
+    margin-bottom: 100px;
+  }
+
+  .section-title {
+    margin-bottom: 50px;
+    font-size: 48px;
+    line-height: 54px;
+  }
+}

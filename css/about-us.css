@@ -29,3 +29,44 @@
   line-height: 18px;
   letter-spacing: -0.02em;
 }
+
+.about-us-image-tablet {
+  display: none;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .about-us-title {
+    margin-bottom: 50px;
+    line-height: 54px;
+  }
+
+  .about-us-content {
+    gap: 50px;
+  }
+
+  .about-us-image {
+    height: 340px;
+    border-radius: 1000px;
+  }
+
+  .about-us-image-mobile {
+    display: none;
+  }
+
+  .about-us-image-tablet {
+    display: block;
+  }
+
+  .about-us-description {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .about-us-text {
+    flex: 0 0 280px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+}

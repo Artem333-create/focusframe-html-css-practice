@@ -64,6 +64,13 @@
   object-fit: cover;
 }
 
+.hero-students-copy {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
 .hero-students-text {
   max-width: 67px;
   font-size: 14px;
@@ -117,4 +124,106 @@
   height: auto;
   margin: 34px auto 0;
   object-fit: contain;
+}
+
+.hero-student-image-tablet,
+.hero-image-tablet {
+  display: none;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .hero {
+    padding: 40px 0 100px;
+  }
+
+  .hero-content {
+    padding: 64px 32px 0;
+  }
+
+  .hero-title {
+    max-width: 517px;
+    font-size: 60px;
+    line-height: 64px;
+  }
+
+  .hero-text {
+    max-width: 418px;
+  }
+
+  .hero-details {
+    flex-wrap: nowrap;
+    height: 56px;
+  }
+
+  .hero-students-link {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 12px;
+    width: 231px;
+  }
+
+  .hero-students-list {
+    flex-shrink: 0;
+    width: 137px;
+  }
+
+  .hero-students-item + .hero-students-item {
+    margin-left: -14px;
+  }
+
+  .hero-students-item:last-child {
+    margin-left: -11px;
+  }
+
+  .hero-student-image {
+    width: 54px;
+    height: 54px;
+    border: none;
+  }
+
+  .hero-student-image-mobile,
+  .hero-image-mobile {
+    display: none;
+  }
+
+  .hero-student-image-tablet,
+  .hero-image-tablet {
+    display: block;
+  }
+
+  .hero-students-copy {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 82px;
+  }
+
+  .hero-students-text {
+    max-width: 82px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .hero-star {
+    width: 50px;
+    height: 50px;
+  }
+
+  .hero-reviews-info {
+    gap: 8px;
+  }
+
+  .hero-reviews-label,
+  .hero-reviews-count {
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+  }
+
+  .hero-image {
+    max-width: 393px;
+    margin-top: 40px;
+  }
 }

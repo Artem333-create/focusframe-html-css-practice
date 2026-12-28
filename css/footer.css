@@ -119,3 +119,62 @@
 .footer-copyright {
   flex-shrink: 0;
 }
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .footer {
+    max-width: 768px;
+    margin: 0 auto;
+    padding: 49px 0 25px;
+    background-image: image-set(
+      url('../images/tablet/grid-footer.png') 1x,
+      url('../images/tablet/grid-footer@2x.png') 2x
+    );
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: 768px 331px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  .footer-top {
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .footer-info {
+    flex: 0 0 152px;
+    margin-right: 48px;
+  }
+
+  .footer-logo {
+    margin-bottom: 21px;
+  }
+
+  .footer-socials {
+    flex: 0 0 77px;
+    margin-right: 25px;
+  }
+
+  .footer-nav {
+    flex: 0 0 97px;
+    margin-right: 59px;
+  }
+
+  .footer-form {
+    flex: 0 0 246px;
+    margin-top: 0;
+  }
+
+  .footer-form-input::placeholder {
+    color: rgba(18, 18, 18, 0.7);
+  }
+
+  .footer-bottom {
+    margin-top: 74px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+}

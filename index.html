@@ -7,90 +7,102 @@
       name="description"
       content="Focus.Frame photography school: courses, mentors, and student reviews."
     >
+
     <title>Focus.Frame</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap"
       rel="stylesheet"
     >
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
     >
+
     <link rel="stylesheet" href="./css/main.css">
   </head>
 
   <body>
     <!-- Header -->
+
     <header class="header" id="header">
       <div class="container header-container">
-        <nav class="nav" aria-label="Main navigation">
-          <a class="logo" href="./index.html" aria-label="Focus.Frame home">
+        <div class="header-frame">
+          <nav class="nav" aria-label="Main navigation">
+            <a class="logo" href="./index.html" aria-label="Focus.Frame home">
+              <img
+                src="./images/logo.svg"
+                alt="Focus.Frame"
+                width="127"
+                height="20"
+              >
+            </a>
+
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a class="nav-link" href="#about-us">About us</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#our-courses">Our courses</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#our-mentors">Our mentors</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#reviews">Reviews</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#contacts">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+
+          <a
+            class="header-camera-link"
+            href="#sign-up"
+            aria-label="Sign up for a photography course"
+          >
             <img
-              src="./images/logo.svg"
-              alt="Focus.Frame"
-              width="127"
-              height="20"
+              class="header-camera-icon"
+              src="./images/camera-icon.svg"
+              alt=""
+              width="16"
+              height="16"
             >
           </a>
 
-          <ul class="nav-list">
-            <li class="nav-item">
-              <a class="nav-link" href="#about-us">About us</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#our-courses">Our courses</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#our-mentors">Our mentors</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#reviews">Reviews</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contacts">Contacts</a>
-            </li>
-          </ul>
-        </nav>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+          >
+            <img
+              class="menu-toggle-icon"
+              src="./images/menu.svg"
+              alt=""
+              width="32"
+              height="22"
+            >
+          </button>
+        </div>
 
         <a class="header-sign-up" href="#sign-up">Sign up</a>
-
-        <a
-          class="header-camera-link"
-          href="#sign-up"
-          aria-label="Sign up for a photography course"
-        >
-          <img
-            class="header-camera-icon"
-            src="./images/camera-icon.svg"
-            alt=""
-            width="16"
-            height="16"
-          >
-        </a>
-
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Open menu"
-          aria-controls="mobile-menu"
-          aria-expanded="false"
-        >
-          <img
-            class="menu-toggle-icon"
-            src="./images/menu.svg"
-            alt=""
-            width="32"
-            height="22"
-          >
-        </button>
       </div>
     </header>
 
     <main>
       <!-- Hero -->
+
       <section class="hero" id="hero" aria-labelledby="hero-title">
         <div class="container">
           <div class="hero-content">
@@ -111,7 +123,7 @@
                   <ul class="hero-students-list" aria-label="Our students">
                     <li class="hero-students-item">
                       <img
-                        class="hero-student-image"
+                        class="hero-student-image hero-student-image-mobile"
                         src="./images/student-1.png"
                         srcset="
                           ./images/student-1.png    1x,
@@ -121,11 +133,23 @@
                         width="44"
                         height="44"
                       >
+
+                      <img
+                        class="hero-student-image hero-student-image-tablet"
+                        src="./images/tablet/student-1.png"
+                        srcset="
+                          ./images/tablet/student-1.png    1x,
+                          ./images/tablet/student-1@2x.png 2x
+                        "
+                        alt="Photography school student"
+                        width="54"
+                        height="54"
+                      >
                     </li>
 
                     <li class="hero-students-item">
                       <img
-                        class="hero-student-image"
+                        class="hero-student-image hero-student-image-mobile"
                         src="./images/student-2.png"
                         srcset="
                           ./images/student-2.png    1x,
@@ -135,11 +159,23 @@
                         width="44"
                         height="44"
                       >
+
+                      <img
+                        class="hero-student-image hero-student-image-tablet"
+                        src="./images/tablet/student-2.png"
+                        srcset="
+                          ./images/tablet/student-2.png    1x,
+                          ./images/tablet/student-2@2x.png 2x
+                        "
+                        alt="Photography school student"
+                        width="54"
+                        height="54"
+                      >
                     </li>
 
                     <li class="hero-students-item">
                       <img
-                        class="hero-student-image"
+                        class="hero-student-image hero-student-image-mobile"
                         src="./images/student-3.png"
                         srcset="
                           ./images/student-3.png    1x,
@@ -149,18 +185,32 @@
                         width="44"
                         height="44"
                       >
+
+                      <img
+                        class="hero-student-image hero-student-image-tablet"
+                        src="./images/tablet/student-3.png"
+                        srcset="
+                          ./images/tablet/student-3.png    1x,
+                          ./images/tablet/student-3@2x.png 2x
+                        "
+                        alt="Photography school student"
+                        width="54"
+                        height="54"
+                      >
                     </li>
                   </ul>
 
-                  <span class="hero-students-text">Our happy students</span>
+                  <span class="hero-students-copy">
+                    <span class="hero-students-text">Our happy students</span>
 
-                  <img
-                    class="hero-arrow-icon"
-                    src="./images/arrow-right.svg"
-                    alt=""
-                    width="18"
-                    height="9"
-                  >
+                    <img
+                      class="hero-arrow-icon"
+                      src="./images/arrow-right.svg"
+                      alt=""
+                      width="18"
+                      height="9"
+                    >
+                  </span>
                 </a>
 
                 <a class="hero-reviews-link" href="#reviews">
@@ -182,7 +232,7 @@
             </div>
 
             <img
-              class="hero-image"
+              class="hero-image hero-image-mobile"
               src="./images/hero-mobile.png"
               srcset="
                 ./images/hero-mobile.png    1x,
@@ -192,11 +242,24 @@
               width="259"
               height="314"
             >
+
+            <img
+              class="hero-image hero-image-tablet"
+              src="./images/tablet/hero-photographer.png"
+              srcset="
+                ./images/tablet/hero-photographer.png    1x,
+                ./images/tablet/hero-photographer@2x.png 2x
+              "
+              alt="Photographer holding a camera"
+              width="393"
+              height="434"
+            >
           </div>
         </div>
       </section>
 
       <!-- Advertisement -->
+
       <section class="advertisement" aria-labelledby="advertisement-title">
         <h2 class="sr-only" id="advertisement-title">
           Develop your photography skills
@@ -211,6 +274,7 @@
       </section>
 
       <!-- About us -->
+
       <section
         class="section about-us"
         id="about-us"
@@ -223,7 +287,7 @@
 
           <div class="about-us-content">
             <img
-              class="about-us-image"
+              class="about-us-image about-us-image-mobile"
               src="./images/about-mobile.png"
               srcset="
                 ./images/about-mobile.png    1x,
@@ -232,6 +296,19 @@
               alt="Camera with a large lens"
               width="335"
               height="209"
+              loading="lazy"
+            >
+
+            <img
+              class="about-us-image about-us-image-tablet"
+              src="./images/tablet/about-camera.png"
+              srcset="
+                ./images/tablet/about-camera.png    1x,
+                ./images/tablet/about-camera@2x.png 2x
+              "
+              alt="Camera with a large lens"
+              width="704"
+              height="340"
               loading="lazy"
             >
 
@@ -260,6 +337,7 @@
       </section>
 
       <!-- Our courses -->
+
       <section
         class="section our-courses"
         id="our-courses"
@@ -364,6 +442,7 @@
       </section>
 
       <!-- Our mentors -->
+
       <section
         class="section our-mentors"
         id="our-mentors"
@@ -377,11 +456,24 @@
           <ul class="our-mentors-list">
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image"
+                class="our-mentors-image our-mentors-image-mobile"
                 src="./images/mentor-emilia.png"
                 srcset="
                   ./images/mentor-emilia.png    1x,
                   ./images/mentor-emilia@2x.png 2x
+                "
+                alt="Emilia Smith"
+                width="180"
+                height="180"
+                loading="lazy"
+              >
+
+              <img
+                class="our-mentors-image our-mentors-image-tablet"
+                src="./images/tablet/mentor-emilia.png"
+                srcset="
+                  ./images/tablet/mentor-emilia.png    1x,
+                  ./images/tablet/mentor-emilia@2x.png 2x
                 "
                 alt="Emilia Smith"
                 width="180"
@@ -395,11 +487,24 @@
 
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image"
+                class="our-mentors-image our-mentors-image-mobile"
                 src="./images/mentor-alex.png"
                 srcset="
                   ./images/mentor-alex.png    1x,
                   ./images/mentor-alex@2x.png 2x
+                "
+                alt="Alex Lebedev"
+                width="180"
+                height="180"
+                loading="lazy"
+              >
+
+              <img
+                class="our-mentors-image our-mentors-image-tablet"
+                src="./images/tablet/mentor-alex.png"
+                srcset="
+                  ./images/tablet/mentor-alex.png    1x,
+                  ./images/tablet/mentor-alex@2x.png 2x
                 "
                 alt="Alex Lebedev"
                 width="180"
@@ -413,11 +518,24 @@
 
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image"
+                class="our-mentors-image our-mentors-image-mobile"
                 src="./images/mentor-mia.png"
                 srcset="
                   ./images/mentor-mia.png    1x,
                   ./images/mentor-mia@2x.png 2x
+                "
+                alt="Mia Dubrovska"
+                width="180"
+                height="180"
+                loading="lazy"
+              >
+
+              <img
+                class="our-mentors-image our-mentors-image-tablet"
+                src="./images/tablet/mentor-mia.png"
+                srcset="
+                  ./images/tablet/mentor-mia.png    1x,
+                  ./images/tablet/mentor-mia@2x.png 2x
                 "
                 alt="Mia Dubrovska"
                 width="180"
@@ -431,11 +549,24 @@
 
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image"
+                class="our-mentors-image our-mentors-image-mobile"
                 src="./images/mentor-eliot.png"
                 srcset="
                   ./images/mentor-eliot.png    1x,
                   ./images/mentor-eliot@2x.png 2x
+                "
+                alt="Eliot Kovalev"
+                width="180"
+                height="180"
+                loading="lazy"
+              >
+
+              <img
+                class="our-mentors-image our-mentors-image-tablet"
+                src="./images/tablet/mentor-eliot.png"
+                srcset="
+                  ./images/tablet/mentor-eliot.png    1x,
+                  ./images/tablet/mentor-eliot@2x.png 2x
                 "
                 alt="Eliot Kovalev"
                 width="180"
@@ -451,6 +582,7 @@
       </section>
 
       <!-- Sign up -->
+
       <section
         class="section sign-up"
         id="sign-up"
@@ -512,10 +644,8 @@
 
               <p class="sign-up-policy">
                 By clicking on "Send" button, you agree to our
-                <a class="sign-up-policy-link" href="#privacy-policy">
-                  Privacy Policy</a
-                >, and allow Promodo to use this information for marketing
-                purposes.
+                <a class="sign-up-policy-link" href="#privacy-policy">Privacy Policy</a>,
+                and allow Promodo to use this information for marketing purposes.
               </p>
             </form>
           </div>
@@ -551,6 +681,7 @@
       </section>
 
       <!-- Reviews -->
+
       <section
         class="section reviews"
         id="reviews"
@@ -565,11 +696,24 @@
             <li class="reviews-item">
               <div class="reviews-header">
                 <img
-                  class="reviews-avatar"
+                  class="reviews-avatar reviews-avatar-mobile"
                   src="./images/review-abraham.png"
                   srcset="
                     ./images/review-abraham.png    1x,
                     ./images/review-abraham@2x.png 2x
+                  "
+                  alt="Abraham Baker"
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                >
+
+                <img
+                  class="reviews-avatar reviews-avatar-tablet"
+                  src="./images/tablet/review-abraham.png"
+                  srcset="
+                    ./images/tablet/review-abraham.png    1x,
+                    ./images/tablet/review-abraham@2x.png 2x
                   "
                   alt="Abraham Baker"
                   width="56"
@@ -594,6 +738,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star"
                     src="./images/star-filled.svg"
@@ -601,6 +746,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star"
                     src="./images/star-filled.svg"
@@ -608,6 +754,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star"
                     src="./images/star-filled.svg"
@@ -615,6 +762,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star reviews-star-empty"
                     src="./images/star-empty.svg"
@@ -639,7 +787,10 @@
                 <img
                   class="reviews-avatar"
                   src="./images/user.png"
-                  srcset="./images/user.png 1x, ./images/user@2x.png 2x"
+                  srcset="
+                    ./images/user.png    1x,
+                    ./images/user@2x.png 2x
+                  "
                   alt="Amanda Lowery"
                   width="56"
                   height="56"
@@ -663,6 +814,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star"
                     src="./images/star-filled.svg"
@@ -670,6 +822,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star"
                     src="./images/star-filled.svg"
@@ -677,6 +830,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star"
                     src="./images/star-filled.svg"
@@ -684,6 +838,7 @@
                     width="16"
                     height="16"
                   >
+
                   <img
                     class="reviews-star reviews-star-empty"
                     src="./images/star-empty.svg"
@@ -708,6 +863,7 @@
     </main>
 
     <!-- Footer -->
+
     <footer class="footer" id="contacts">
       <div class="container">
         <div class="footer-top">
@@ -743,6 +899,7 @@
                 Instagram
               </a>
             </li>
+
             <li>
               <a
                 class="footer-social-link"
@@ -753,6 +910,7 @@
                 Facebook
               </a>
             </li>
+
             <li>
               <a
                 class="footer-social-link"
@@ -770,15 +928,19 @@
               <li>
                 <a class="footer-nav-link" href="#about-us">About us</a>
               </li>
+
               <li>
                 <a class="footer-nav-link" href="#our-courses">Our courses</a>
               </li>
+
               <li>
                 <a class="footer-nav-link" href="#our-mentors">Our mentors</a>
               </li>
+
               <li>
                 <a class="footer-nav-link" href="#reviews">Reviews</a>
               </li>
+
               <li>
                 <a class="footer-nav-link" href="#contacts">Contacts</a>
               </li>
@@ -815,6 +977,7 @@
                 Privacy Policy
               </a>
             </li>
+
             <li>
               <a
                 class="footer-legal-link"
@@ -827,13 +990,15 @@
           </ul>
 
           <p class="footer-copyright">
-  2024 Focus Frame<br>&copy; All rights reserved
-</p>
+            2024 Focus Frame<br>
+            &copy; All rights reserved
+          </p>
         </div>
       </div>
     </footer>
 
     <!-- Mobile menu -->
+
     <div
       class="mobile-menu"
       id="mobile-menu"
@@ -843,8 +1008,17 @@
       hidden
     >
       <div class="mobile-menu-panel">
-        <button class="mobile-menu-close" type="button" aria-label="Close menu">
-          <img src="./images/close.svg" alt="" width="32" height="32">
+        <button
+          class="mobile-menu-close"
+          type="button"
+          aria-label="Close menu"
+        >
+          <img
+            src="./images/close.svg"
+            alt=""
+            width="32"
+            height="32"
+          >
         </button>
 
         <nav class="mobile-menu-nav" aria-label="Mobile navigation">
@@ -852,15 +1026,19 @@
             <li>
               <a class="mobile-menu-link" href="#about-us">About us</a>
             </li>
+
             <li>
               <a class="mobile-menu-link" href="#our-courses">Our courses</a>
             </li>
+
             <li>
               <a class="mobile-menu-link" href="#our-mentors">Our mentors</a>
             </li>
+
             <li>
               <a class="mobile-menu-link" href="#reviews">Reviews</a>
             </li>
+
             <li>
               <a class="mobile-menu-link" href="#contacts">Contacts</a>
             </li>
@@ -868,7 +1046,7 @@
         </nav>
 
         <img
-          class="mobile-menu-image"
+          class="mobile-menu-image mobile-menu-image-mobile"
           src="./images/Rectangle%206.png"
           srcset="
             ./images/Rectangle%206.png    1x,
@@ -877,6 +1055,19 @@
           alt=""
           width="218"
           height="329"
+          loading="lazy"
+        >
+
+        <img
+          class="mobile-menu-image mobile-menu-image-tablet"
+          src="./images/tablet/menu-camera.png"
+          srcset="
+            ./images/tablet/menu-camera.png    1x,
+            ./images/tablet/menu-camera@2x.png 2x
+          "
+          alt=""
+          width="480"
+          height="476"
           loading="lazy"
         >
       </div>

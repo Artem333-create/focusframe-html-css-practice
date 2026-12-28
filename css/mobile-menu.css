@@ -81,3 +81,50 @@
   height: auto;
   margin-top: auto;
 }
+
+.mobile-menu-image-tablet {
+  display: none;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .mobile-menu {
+    background-color: rgba(18, 18, 18, 0.4);
+  }
+
+  .mobile-menu-panel {
+    width: 480px;
+  }
+
+  .mobile-menu-close {
+    right: 32px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .mobile-menu-close img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .mobile-menu-nav {
+    margin-top: 232px;
+    margin-bottom: 114px;
+    padding: 0 64px;
+  }
+
+  .mobile-menu-list {
+    gap: 28px;
+  }
+
+  .mobile-menu-image-mobile {
+    display: none;
+  }
+
+  .mobile-menu-image-tablet {
+    display: block;
+    height: 476px;
+    object-fit: cover;
+  }
+}

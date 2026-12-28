@@ -1,19 +1,24 @@
 .header {
-  padding: 20px 20px 0;
+  padding: 20px 0 0;
 }
 
 .header-container {
   display: flex;
   align-items: center;
   gap: 14px;
-  width: 100%;
-  max-width: 335px;
+}
+
+.header-frame {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
   min-height: 50px;
-  margin: 0 auto;
   padding: 0 20px;
-  background-color: #121212;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 12px;
+  background-color: #121212;
 }
 
 .nav {
@@ -53,4 +58,51 @@
   border: none;
   background-color: transparent;
   color: #ffffff;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .header-frame {
+    min-height: 60px;
+    padding-right: 19px;
+    padding-left: 19px;
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+  }
+
+  .header-camera-link {
+    display: none;
+  }
+
+  .menu-toggle {
+    width: 40px;
+  }
+
+  .menu-toggle-icon {
+    width: 40px;
+    height: 28px;
+  }
+
+  .header-sign-up {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 187px;
+    min-height: 60px;
+    padding: 16px 0;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #121212;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
 }

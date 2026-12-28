@@ -70,3 +70,58 @@
   color: #777777;
   letter-spacing: -0.02em;
 }
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .our-courses-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 58px;
+    margin-bottom: 50px;
+  }
+
+  .our-courses-title {
+    flex: 0 0 265px;
+    margin-bottom: 0;
+  }
+
+  .our-courses-description {
+    flex: 1;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .our-courses-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .our-courses-item {
+    flex-basis: calc((100% - 20px) / 2);
+    min-height: 452px;
+    padding: 31px;
+  }
+
+  .our-courses-top {
+    margin-bottom: 32px;
+  }
+
+  .our-courses-number {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: -0.02em;
+  }
+
+  .our-courses-subtitle {
+    max-width: 265px;
+    line-height: 32px;
+    letter-spacing: 0;
+  }
+
+  .our-courses-text {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 16px;
+    line-height: 20px;
+  }
+}

@@ -1,14 +1,17 @@
 /* Плавний перехід до секцій */
+
 html {
   scroll-behavior: smooth;
 }
 
 /* Тривалість ефектів */
+
 :root {
   --effects-duration: 250ms;
 }
 
 /* Плавність кнопок */
+
 .header-sign-up,
 .sign-up-button,
 .footer-form-button {
@@ -18,6 +21,7 @@ html {
 }
 
 /* Плавність посилань */
+
 .nav-link,
 .footer-social-link,
 .footer-nav-link,
@@ -28,6 +32,7 @@ html {
 }
 
 /* Плавність прозорості */
+
 .header-camera-icon,
 .mobile-menu-close,
 .mobile-menu-link {
@@ -43,6 +48,7 @@ html {
 }
 
 /* Основні кнопки */
+
 .header-sign-up,
 .sign-up-button {
   background-color: #ffffff;
@@ -58,6 +64,7 @@ html {
 }
 
 /* Кнопки зі стрілками */
+
 .our-courses-link:hover,
 .our-courses-link:focus-visible {
   background-color: #bea69e;
@@ -69,6 +76,7 @@ html {
 }
 
 /* Камера в шапці */
+
 .header-camera-icon {
   opacity: 0.4;
 }
@@ -79,6 +87,7 @@ html {
 }
 
 /* Збільшення і рух іконки меню */
+
 .menu-toggle-icon {
   transition: transform var(--effects-duration) ease;
 }
@@ -89,6 +98,7 @@ html {
 }
 
 /* Посилання */
+
 .nav-link:hover,
 .nav-link:focus-visible,
 .footer-social-link:hover,
@@ -105,6 +115,7 @@ html {
 }
 
 /* Кнопка підписки */
+
 .footer-form-button:hover,
 .footer-form-button:focus-visible {
   background-color: #bea69e;
@@ -112,6 +123,7 @@ html {
 }
 
 /* Мобільне меню */
+
 .mobile-menu-close:hover,
 .mobile-menu-close:focus-visible,
 .mobile-menu-link:hover,
@@ -120,6 +132,7 @@ html {
 }
 
 /* Поля форми */
+
 .sign-up-input,
 .sign-up-textarea {
   transition: border-color var(--effects-duration) ease;
@@ -138,6 +151,7 @@ html {
 }
 
 /* Налаштування зменшеного руху */
+
 @media (prefers-reduced-motion: reduce) {
   :root {
     --effects-duration: 0ms;

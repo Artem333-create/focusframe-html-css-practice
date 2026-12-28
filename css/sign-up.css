@@ -88,7 +88,62 @@
   text-underline-offset: 2px;
 }
 
-/* Декоративні зображення підключимо пізніше. */
 .sign-up-images {
   display: none;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 768px) {
+  .sign-up-content {
+    max-width: 480px;
+  }
+
+  .sign-up-title {
+    margin-bottom: 20px;
+  }
+
+  .sign-up-text {
+    max-width: 480px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .sign-up-form {
+    gap: 0;
+  }
+
+  .sign-up-label + .sign-up-label {
+    margin-top: 14px;
+  }
+
+  .sign-up-input,
+  .sign-up-textarea {
+    padding: 19px 17px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .sign-up-input {
+    height: 60px;
+  }
+
+  .sign-up-textarea {
+    height: 119px;
+    min-height: 119px;
+  }
+
+  .sign-up-button {
+    min-height: 60px;
+    margin-top: 40px;
+    padding: 16px 0;
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .sign-up-policy {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 18px;
+  }
 }
