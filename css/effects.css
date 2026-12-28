@@ -3,20 +3,21 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Плавність ефектів */
+/* Тривалість ефектів */
 :root {
   --effects-duration: 250ms;
 }
 
+/* Плавність кнопок */
 .header-sign-up,
 .sign-up-button,
-.our-courses-link,
 .footer-form-button {
   transition:
     background-color var(--effects-duration) ease,
     color var(--effects-duration) ease;
 }
 
+/* Плавність посилань */
 .nav-link,
 .footer-social-link,
 .footer-nav-link,
@@ -26,11 +27,15 @@ html {
   transition: color var(--effects-duration) ease;
 }
 
+/* Плавність прозорості */
 .header-camera-icon,
-.menu-toggle-icon,
 .mobile-menu-close,
 .mobile-menu-link {
   transition: opacity var(--effects-duration) ease;
+}
+
+.our-courses-link {
+  transition: background-color var(--effects-duration) ease;
 }
 
 .our-courses-link > img {
@@ -56,7 +61,6 @@ html {
 .our-courses-link:hover,
 .our-courses-link:focus-visible {
   background-color: #bea69e;
-  color: #ffffff;
 }
 
 .our-courses-link:hover > img,
@@ -74,10 +78,14 @@ html {
   opacity: 1;
 }
 
-/* Кнопка відкриття меню */
+/* Збільшення і рух іконки меню */
+.menu-toggle-icon {
+  transition: transform var(--effects-duration) ease;
+}
+
 .menu-toggle:hover .menu-toggle-icon,
 .menu-toggle:focus-visible .menu-toggle-icon {
-  opacity: 0.7;
+  transform: translateY(-2px) scale(1.18);
 }
 
 /* Посилання */
@@ -138,22 +146,7 @@ html {
   html {
     scroll-behavior: auto;
   }
-}
 
-/* Збільшення і рух іконки меню */
-.menu-toggle-icon {
-  transition:
-    transform var(--effects-duration) ease,
-    opacity var(--effects-duration) ease;
-}
-
-.menu-toggle:hover .menu-toggle-icon,
-.menu-toggle:focus-visible .menu-toggle-icon {
-  transform: translateY(-2px) scale(1.18);
-  opacity: 1;
-}
-
-@media (prefers-reduced-motion: reduce) {
   .menu-toggle:hover .menu-toggle-icon,
   .menu-toggle:focus-visible .menu-toggle-icon {
     transform: none;
