@@ -1,0 +1,161 @@
+/* Плавний перехід до секцій */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Плавність ефектів */
+:root {
+  --effects-duration: 250ms;
+}
+
+.header-sign-up,
+.sign-up-button,
+.our-courses-link,
+.footer-form-button {
+  transition:
+    background-color var(--effects-duration) ease,
+    color var(--effects-duration) ease;
+}
+
+.nav-link,
+.footer-social-link,
+.footer-nav-link,
+.footer-phone,
+.footer-legal-link,
+.sign-up-policy-link {
+  transition: color var(--effects-duration) ease;
+}
+
+.header-camera-icon,
+.menu-toggle-icon,
+.mobile-menu-close,
+.mobile-menu-link {
+  transition: opacity var(--effects-duration) ease;
+}
+
+.our-courses-link > img {
+  transition: filter var(--effects-duration) ease;
+}
+
+/* Основні кнопки */
+.header-sign-up,
+.sign-up-button {
+  background-color: #ffffff;
+  color: #121212;
+}
+
+.header-sign-up:hover,
+.header-sign-up:focus-visible,
+.sign-up-button:hover,
+.sign-up-button:focus-visible {
+  background-color: #1d1d1d;
+  color: #bea69e;
+}
+
+/* Кнопки зі стрілками */
+.our-courses-link:hover,
+.our-courses-link:focus-visible {
+  background-color: #bea69e;
+  color: #ffffff;
+}
+
+.our-courses-link:hover > img,
+.our-courses-link:focus-visible > img {
+  filter: brightness(0) invert(1);
+}
+
+/* Камера в шапці */
+.header-camera-icon {
+  opacity: 0.4;
+}
+
+.header-camera-link:hover .header-camera-icon,
+.header-camera-link:focus-visible .header-camera-icon {
+  opacity: 1;
+}
+
+/* Кнопка відкриття меню */
+.menu-toggle:hover .menu-toggle-icon,
+.menu-toggle:focus-visible .menu-toggle-icon {
+  opacity: 0.7;
+}
+
+/* Посилання */
+.nav-link:hover,
+.nav-link:focus-visible,
+.footer-social-link:hover,
+.footer-social-link:focus-visible,
+.footer-nav-link:hover,
+.footer-nav-link:focus-visible,
+.footer-phone:hover,
+.footer-phone:focus-visible,
+.footer-legal-link:hover,
+.footer-legal-link:focus-visible,
+.sign-up-policy-link:hover,
+.sign-up-policy-link:focus-visible {
+  color: #bea69e;
+}
+
+/* Кнопка підписки */
+.footer-form-button:hover,
+.footer-form-button:focus-visible {
+  background-color: #bea69e;
+  color: #121212;
+}
+
+/* Мобільне меню */
+.mobile-menu-close:hover,
+.mobile-menu-close:focus-visible,
+.mobile-menu-link:hover,
+.mobile-menu-link:focus-visible {
+  opacity: 0.7;
+}
+
+/* Поля форми */
+.sign-up-input,
+.sign-up-textarea {
+  transition: border-color var(--effects-duration) ease;
+}
+
+.sign-up-input:focus,
+.sign-up-textarea:focus {
+  border-color: rgba(255, 255, 255, 0.5);
+  outline: none;
+}
+
+.sign-up-input:focus-visible,
+.sign-up-textarea:focus-visible {
+  outline: 2px solid #bea69e;
+  outline-offset: 4px;
+}
+
+/* Налаштування зменшеного руху */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --effects-duration: 0ms;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Збільшення і рух іконки меню */
+.menu-toggle-icon {
+  transition:
+    transform var(--effects-duration) ease,
+    opacity var(--effects-duration) ease;
+}
+
+.menu-toggle:hover .menu-toggle-icon,
+.menu-toggle:focus-visible .menu-toggle-icon {
+  transform: translateY(-2px) scale(1.18);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-toggle:hover .menu-toggle-icon,
+  .menu-toggle:focus-visible .menu-toggle-icon {
+    transform: none;
+  }
+}
