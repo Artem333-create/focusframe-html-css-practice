@@ -124,10 +124,10 @@
                     <li class="hero-students-item">
                       <img
                         class="hero-student-image hero-student-image-mobile"
-                        src="./images/student-1.png"
+                        src="./images/student-1-mobile-1x.png"
                         srcset="
-                          ./images/student-1.png    1x,
-                          ./images/student-1@2x.png 2x
+                          ./images/student-1-mobile-1x.png    1x,
+                          ./images/student-1-mobile-2x.png 2x
                         "
                         alt="Photography school student"
                         width="44"
@@ -136,10 +136,10 @@
 
                       <img
                         class="hero-student-image hero-student-image-tablet"
-                        src="./images/tablet/student-1.png"
+                        src="./images/student-1-tablet-1x.png"
                         srcset="
-                          ./images/tablet/student-1.png    1x,
-                          ./images/tablet/student-1@2x.png 2x
+                          ./images/student-1-tablet-1x.png    1x,
+                          ./images/student-1-tablet-2x.png 2x
                         "
                         alt="Photography school student"
                         width="54"
@@ -150,10 +150,10 @@
                     <li class="hero-students-item">
                       <img
                         class="hero-student-image hero-student-image-mobile"
-                        src="./images/student-2.png"
+                        src="./images/student-2-mobile-1x.png"
                         srcset="
-                          ./images/student-2.png    1x,
-                          ./images/student-2@2x.png 2x
+                          ./images/student-2-mobile-1x.png    1x,
+                          ./images/student-2-mobile-2x.png 2x
                         "
                         alt="Photography school student"
                         width="44"
@@ -162,10 +162,10 @@
 
                       <img
                         class="hero-student-image hero-student-image-tablet"
-                        src="./images/tablet/student-2.png"
+                        src="./images/student-2-tablet-1x.png"
                         srcset="
-                          ./images/tablet/student-2.png    1x,
-                          ./images/tablet/student-2@2x.png 2x
+                          ./images/student-2-tablet-1x.png    1x,
+                          ./images/student-2-tablet-2x.png 2x
                         "
                         alt="Photography school student"
                         width="54"
@@ -176,10 +176,10 @@
                     <li class="hero-students-item">
                       <img
                         class="hero-student-image hero-student-image-mobile"
-                        src="./images/student-3.png"
+                        src="./images/student-3-mobile-1x.png"
                         srcset="
-                          ./images/student-3.png    1x,
-                          ./images/student-3@2x.png 2x
+                          ./images/student-3-mobile-1x.png    1x,
+                          ./images/student-3-mobile-2x.png 2x
                         "
                         alt="Photography school student"
                         width="44"
@@ -188,10 +188,10 @@
 
                       <img
                         class="hero-student-image hero-student-image-tablet"
-                        src="./images/tablet/student-3.png"
+                        src="./images/student-3-tablet-1x.png"
                         srcset="
-                          ./images/tablet/student-3.png    1x,
-                          ./images/tablet/student-3@2x.png 2x
+                          ./images/student-3-tablet-1x.png    1x,
+                          ./images/student-3-tablet-2x.png 2x
                         "
                         alt="Photography school student"
                         width="54"
@@ -231,29 +231,42 @@
               </div>
             </div>
 
-            <img
-              class="hero-image hero-image-mobile"
-              src="./images/hero-mobile.png"
-              srcset="
-                ./images/hero-mobile.png    1x,
-                ./images/hero-mobile@2x.png 2x
-              "
-              alt="Photographer holding a camera"
-              width="259"
-              height="314"
-            >
+           <picture class="hero-picture">
+  <!-- Desktop -->
+  <source
+    media="(min-width: 1280px)"
+    srcset="
+      ./images/hero-desktop-1x.png 1x,
+      ./images/hero-desktop-2x.png 2x
+    "
+    width="397"
+    height="520"
+  >
 
-            <img
-              class="hero-image hero-image-tablet"
-              src="./images/tablet/hero-photographer.png"
-              srcset="
-                ./images/tablet/hero-photographer.png    1x,
-                ./images/tablet/hero-photographer@2x.png 2x
-              "
-              alt="Photographer holding a camera"
-              width="393"
-              height="434"
-            >
+  <!-- Tablet -->
+  <source
+    media="(min-width: 768px)"
+    srcset="
+      ./images/hero-tablet-1x.png 1x,
+      ./images/hero-tablet-2x.png 2x
+    "
+    width="393"
+    height="434"
+  >
+
+  <!-- Mobile -->
+  <img
+    class="hero-image"
+    src="./images/hero-mobile-1x.png"
+    srcset="
+      ./images/hero-mobile-1x.png 1x,
+      ./images/hero-mobile-2x.png 2x
+    "
+    alt="Photographer holding a camera"
+    width="259"
+    height="314"
+  >
+</picture>
           </div>
         </div>
       </section>
@@ -288,10 +301,10 @@
           <div class="about-us-content">
             <img
               class="about-us-image about-us-image-mobile"
-              src="./images/about-mobile.png"
+              src="./images/about-mobile-1x.png"
               srcset="
-                ./images/about-mobile.png    1x,
-                ./images/about-mobile@2x.png 2x
+                ./images/about-mobile-1x.png    1x,
+                ./images/about-mobile-2x.png 2x
               "
               alt="Camera with a large lens"
               width="335"
@@ -301,10 +314,10 @@
 
             <img
               class="about-us-image about-us-image-tablet"
-              src="./images/tablet/about-camera.png"
+              src="./images/about-tablet-1x.png"
               srcset="
-                ./images/tablet/about-camera.png    1x,
-                ./images/tablet/about-camera@2x.png 2x
+                ./images/about-tablet-1x.png    1x,
+                ./images/about-tablet-2x.png 2x
               "
               alt="Camera with a large lens"
               width="704"
@@ -456,24 +469,11 @@
           <ul class="our-mentors-list">
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image our-mentors-image-mobile"
-                src="./images/mentor-emilia.png"
+                class="our-mentors-image"
+                src="./images/mentor-emilia-1x.png"
                 srcset="
-                  ./images/mentor-emilia.png    1x,
-                  ./images/mentor-emilia@2x.png 2x
-                "
-                alt="Emilia Smith"
-                width="180"
-                height="180"
-                loading="lazy"
-              >
-
-              <img
-                class="our-mentors-image our-mentors-image-tablet"
-                src="./images/tablet/mentor-emilia.png"
-                srcset="
-                  ./images/tablet/mentor-emilia.png    1x,
-                  ./images/tablet/mentor-emilia@2x.png 2x
+                  ./images/mentor-emilia-1x.png    1x,
+                  ./images/mentor-emilia-2x.png 2x
                 "
                 alt="Emilia Smith"
                 width="180"
@@ -487,24 +487,11 @@
 
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image our-mentors-image-mobile"
-                src="./images/mentor-alex.png"
+                class="our-mentors-image"
+                src="./images/mentor-alex-1x.png"
                 srcset="
-                  ./images/mentor-alex.png    1x,
-                  ./images/mentor-alex@2x.png 2x
-                "
-                alt="Alex Lebedev"
-                width="180"
-                height="180"
-                loading="lazy"
-              >
-
-              <img
-                class="our-mentors-image our-mentors-image-tablet"
-                src="./images/tablet/mentor-alex.png"
-                srcset="
-                  ./images/tablet/mentor-alex.png    1x,
-                  ./images/tablet/mentor-alex@2x.png 2x
+                  ./images/mentor-alex-1x.png    1x,
+                  ./images/mentor-alex-2x.png 2x
                 "
                 alt="Alex Lebedev"
                 width="180"
@@ -518,24 +505,11 @@
 
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image our-mentors-image-mobile"
-                src="./images/mentor-mia.png"
+                class="our-mentors-image"
+                src="./images/mentor-mia-1x.png"
                 srcset="
-                  ./images/mentor-mia.png    1x,
-                  ./images/mentor-mia@2x.png 2x
-                "
-                alt="Mia Dubrovska"
-                width="180"
-                height="180"
-                loading="lazy"
-              >
-
-              <img
-                class="our-mentors-image our-mentors-image-tablet"
-                src="./images/tablet/mentor-mia.png"
-                srcset="
-                  ./images/tablet/mentor-mia.png    1x,
-                  ./images/tablet/mentor-mia@2x.png 2x
+                  ./images/mentor-mia-1x.png    1x,
+                  ./images/mentor-mia-2x.png 2x
                 "
                 alt="Mia Dubrovska"
                 width="180"
@@ -549,24 +523,11 @@
 
             <li class="our-mentors-item">
               <img
-                class="our-mentors-image our-mentors-image-mobile"
-                src="./images/mentor-eliot.png"
+                class="our-mentors-image"
+                src="./images/mentor-eliot-1x.png"
                 srcset="
-                  ./images/mentor-eliot.png    1x,
-                  ./images/mentor-eliot@2x.png 2x
-                "
-                alt="Eliot Kovalev"
-                width="180"
-                height="180"
-                loading="lazy"
-              >
-
-              <img
-                class="our-mentors-image our-mentors-image-tablet"
-                src="./images/tablet/mentor-eliot.png"
-                srcset="
-                  ./images/tablet/mentor-eliot.png    1x,
-                  ./images/tablet/mentor-eliot@2x.png 2x
+                  ./images/mentor-eliot-1x.png    1x,
+                  ./images/mentor-eliot-2x.png 2x
                 "
                 alt="Eliot Kovalev"
                 width="180"
@@ -653,10 +614,10 @@
           <div class="sign-up-images" aria-hidden="true">
             <img
               class="sign-up-lens-image"
-              src="./images/isabella-mendes-lRgkUlxJCkA-unsplash%201.png"
+              src="./images/sign-up-lens-1x.png"
               srcset="
-                ./images/isabella-mendes-lRgkUlxJCkA-unsplash%201.png    1x,
-                ./images/isabella-mendes-lRgkUlxJCkA-unsplash%201@2x.png 2x
+                ./images/sign-up-lens-1x.png    1x,
+                ./images/sign-up-lens-2x.png 2x
               "
               alt=""
               width="215"
@@ -666,10 +627,10 @@
 
             <img
               class="sign-up-camera-image"
-              src="./images/video-entry-product%201.png"
+              src="./images/sign-up-camera-1x.png"
               srcset="
-                ./images/video-entry-product%201.png    1x,
-                ./images/video-entry-product%201@2x.png 2x
+                ./images/sign-up-camera-1x.png    1x,
+                ./images/sign-up-camera-2x.png 2x
               "
               alt=""
               width="254"
@@ -696,24 +657,11 @@
             <li class="reviews-item">
               <div class="reviews-header">
                 <img
-                  class="reviews-avatar reviews-avatar-mobile"
-                  src="./images/review-abraham.png"
+                  class="reviews-avatar"
+                  src="./images/review-abraham-1x.png"
                   srcset="
-                    ./images/review-abraham.png    1x,
-                    ./images/review-abraham@2x.png 2x
-                  "
-                  alt="Abraham Baker"
-                  width="56"
-                  height="56"
-                  loading="lazy"
-                >
-
-                <img
-                  class="reviews-avatar reviews-avatar-tablet"
-                  src="./images/tablet/review-abraham.png"
-                  srcset="
-                    ./images/tablet/review-abraham.png    1x,
-                    ./images/tablet/review-abraham@2x.png 2x
+                    ./images/review-abraham-1x.png    1x,
+                    ./images/review-abraham-2x.png 2x
                   "
                   alt="Abraham Baker"
                   width="56"
@@ -786,10 +734,10 @@
               <div class="reviews-header">
                 <img
                   class="reviews-avatar"
-                  src="./images/user.png"
+                  src="./images/review-amanda-1x.png"
                   srcset="
-                    ./images/user.png    1x,
-                    ./images/user@2x.png 2x
+                    ./images/review-amanda-1x.png    1x,
+                    ./images/review-amanda-2x.png 2x
                   "
                   alt="Amanda Lowery"
                   width="56"
@@ -1047,10 +995,10 @@
 
         <img
           class="mobile-menu-image mobile-menu-image-mobile"
-          src="./images/Rectangle%206.png"
+          src="./images/menu-camera-mobile-1x.png"
           srcset="
-            ./images/Rectangle%206.png    1x,
-            ./images/Rectangle%206@2x.png 2x
+            ./images/menu-camera-mobile-1x.png    1x,
+            ./images/menu-camera-mobile-2x.png 2x
           "
           alt=""
           width="218"
@@ -1060,10 +1008,10 @@
 
         <img
           class="mobile-menu-image mobile-menu-image-tablet"
-          src="./images/tablet/menu-camera.png"
+          src="./images/menu-camera-tablet-1x.png"
           srcset="
-            ./images/tablet/menu-camera.png    1x,
-            ./images/tablet/menu-camera@2x.png 2x
+            ./images/menu-camera-tablet-1x.png    1x,
+            ./images/menu-camera-tablet-2x.png 2x
           "
           alt=""
           width="480"

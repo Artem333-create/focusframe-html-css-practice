@@ -1,3 +1,5 @@
+/* ==================== Mobile ==================== */
+
 .hero {
   padding: 20px 0 80px;
 }
@@ -11,6 +13,7 @@
 
 .hero-title {
   margin-bottom: 20px;
+
   font-weight: 500;
   font-size: 40px;
   line-height: 1.1;
@@ -35,6 +38,7 @@
   align-items: flex-start;
   justify-content: flex-start;
   gap: 40px;
+
   margin-top: 40px;
 }
 
@@ -43,6 +47,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 4px;
+
   width: 108px;
 }
 
@@ -59,20 +64,27 @@
 .hero-student-image {
   width: 44px;
   height: 44px;
+
   border: 2px solid #1d1d1d;
   border-radius: 50%;
   object-fit: cover;
+}
+
+.hero-student-image-tablet {
+  display: none;
 }
 
 .hero-students-copy {
   display: flex;
   align-items: center;
   gap: 4px;
+
   width: 100%;
 }
 
 .hero-students-text {
   max-width: 67px;
+
   font-size: 14px;
   line-height: 18px;
   letter-spacing: -0.04em;
@@ -80,7 +92,6 @@
 
 .hero-arrow-icon {
   flex-shrink: 0;
-  margin-left: 0;
 }
 
 .hero-reviews-link {
@@ -94,8 +105,10 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+
   width: 44px;
   height: 44px;
+
   border-radius: 50%;
   background-color: #bea69e;
   color: #121212;
@@ -109,6 +122,7 @@
 
 .hero-reviews-label {
   color: rgba(255, 255, 255, 0.5);
+
   font-size: 14px;
   line-height: 18px;
 }
@@ -118,20 +132,20 @@
   font-size: 16px;
 }
 
+.hero-picture {
+  display: block;
+}
+
 .hero-image {
   width: 100%;
   max-width: 259px;
   height: auto;
   margin: 34px auto 0;
+
   object-fit: contain;
 }
 
-.hero-student-image-tablet,
-.hero-image-tablet {
-  display: none;
-}
-
-/* Tablet */
+/* ==================== Tablet 768 ==================== */
 
 @media screen and (min-width: 768px) {
   .hero {
@@ -144,6 +158,7 @@
 
   .hero-title {
     max-width: 517px;
+
     font-size: 60px;
     line-height: 64px;
   }
@@ -154,13 +169,14 @@
 
   .hero-details {
     flex-wrap: nowrap;
-    height: 56px;
+    min-height: 56px;
   }
 
   .hero-students-link {
     flex-wrap: nowrap;
     align-items: flex-start;
     gap: 12px;
+
     width: 231px;
   }
 
@@ -180,16 +196,15 @@
   .hero-student-image {
     width: 54px;
     height: 54px;
+
     border: none;
   }
 
-  .hero-student-image-mobile,
-  .hero-image-mobile {
+  .hero-student-image-mobile {
     display: none;
   }
 
-  .hero-student-image-tablet,
-  .hero-image-tablet {
+  .hero-student-image-tablet {
     display: block;
   }
 
@@ -197,11 +212,13 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
+
     width: 82px;
   }
 
   .hero-students-text {
     max-width: 82px;
+
     font-size: 16px;
     line-height: 20px;
   }
@@ -225,5 +242,77 @@
   .hero-image {
     max-width: 393px;
     margin-top: 40px;
+  }
+}
+
+/* ==================== Desktop 1280 ==================== */
+
+@media screen and (min-width: 1280px) {
+  .hero {
+    padding: 80px 0 150px;
+  }
+
+  .hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+
+    padding: 80px 50px 0;
+  }
+
+  .hero-info {
+    display: flex;
+    flex-direction: column;
+
+    width: 563px;
+    min-height: 520px;
+    padding-bottom: 50px;
+  }
+
+  .hero-title {
+    max-width: 563px;
+
+    font-size: 64px;
+    line-height: 68px;
+  }
+
+  .hero-details {
+    margin-top: auto;
+  }
+
+  .hero-students-link {
+    width: 229px;
+  }
+
+  .hero-students-list {
+    width: 135px;
+  }
+
+  .hero-picture {
+    flex-shrink: 0;
+
+    width: 397px;
+  }
+
+  .hero-image {
+    max-width: 397px;
+    margin: 0;
+  }
+}
+
+/* ==================== Desktop 1440 ==================== */
+
+@media screen and (min-width: 1440px) {
+  .hero-content {
+    padding-right: 100px;
+  }
+
+  .hero-students-link {
+    width: 231px;
+  }
+
+  .hero-students-list {
+    width: 137px;
   }
 }

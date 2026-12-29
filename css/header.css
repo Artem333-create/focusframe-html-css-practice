@@ -106,3 +106,54 @@
     white-space: nowrap;
   }
 }
+
+/* ==================== Desktop 1280 ==================== */
+
+@media screen and (min-width: 1280px) {
+  .header-container {
+    gap: 20px;
+  }
+
+  .header-frame {
+    padding: 0 49px;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-list {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 20px 0;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .header-sign-up {
+    width: 239px;
+  }
+}
+
+/* ==================== Desktop 1440 ==================== */
+
+@media screen and (min-width: 1440px) {
+  .nav-list {
+    gap: 40px;
+  }
+}

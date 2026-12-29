@@ -32,21 +32,9 @@
   letter-spacing: -0.02em;
 }
 
-.our-mentors-image-tablet {
-  display: none;
-}
-
 /* Tablet */
 
 @media screen and (min-width: 768px) {
-  .our-mentors-image-mobile {
-    display: none;
-  }
-
-  .our-mentors-image-tablet {
-    display: block;
-  }
-
   .our-mentors-list {
     flex-direction: row;
     flex-wrap: wrap;

@@ -70,21 +70,9 @@
   display: none;
 }
 
-.reviews-avatar-tablet {
-  display: none;
-}
-
 /* Tablet */
 
 @media screen and (min-width: 768px) {
-  .reviews-avatar-mobile {
-    display: none;
-  }
-
-  .reviews-avatar-tablet {
-    display: block;
-  }
-
   .reviews-list {
     max-width: 640px;
     margin: 0 auto;

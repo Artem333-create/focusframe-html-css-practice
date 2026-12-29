@@ -128,8 +128,8 @@
     margin: 0 auto;
     padding: 49px 0 25px;
     background-image: image-set(
-      url('../images/tablet/grid-footer.png') 1x,
-      url('../images/tablet/grid-footer@2x.png') 2x
+      url('../images/grid-footer-tablet-1x.png') 1x,
+      url('../images/grid-footer-tablet-2x.png') 2x
     );
     background-repeat: no-repeat;
     background-position: center top;
