@@ -1,3 +1,5 @@
+/* ==================== Mobile ==================== */
+
 .footer {
   margin-top: 40px;
   padding: 40px 0 20px;
@@ -68,10 +70,13 @@
   width: 100%;
   height: 60px;
   padding: 18px;
+
   border: none;
   border-radius: 12px;
+
   background-color: #ffffff;
   color: #121212;
+
   font-size: 16px;
   line-height: 1.25;
 }
@@ -86,10 +91,13 @@
   width: 60px;
   min-height: 60px;
   padding: 0;
+
   border: none;
   border-radius: 12px;
+
   background-color: #1d1d1d;
   color: #ffffff;
+
   font-size: 20px;
   line-height: 1.2;
 }
@@ -104,6 +112,7 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 20px;
+
   margin-top: 40px;
   font-size: 12px;
   line-height: 1.33;
@@ -120,20 +129,23 @@
   flex-shrink: 0;
 }
 
-/* Tablet */
+/* ==================== Tablet 768 ==================== */
 
 @media screen and (min-width: 768px) {
   .footer {
     max-width: 768px;
     margin: 0 auto;
     padding: 49px 0 25px;
+
     background-image: image-set(
       url('../images/grid-footer-tablet-1x.png') 1x,
       url('../images/grid-footer-tablet-2x.png') 2x
     );
+
     background-repeat: no-repeat;
     background-position: center top;
     background-size: 768px 331px;
+
     font-size: 14px;
     line-height: 18px;
   }
@@ -176,5 +188,60 @@
     margin-top: 74px;
     font-size: 14px;
     line-height: 18px;
+  }
+}
+
+/* ==================== Desktop 1280 ==================== */
+
+@media screen and (min-width: 1280px) {
+  .footer {
+    max-width: 1280px;
+    background-image: url('../images/grid-footer-desktop.svg');
+    background-size: 100% 331px;
+  }
+
+  .footer-top {
+    justify-content: space-between;
+  }
+
+  .footer-info,
+  .footer-socials,
+  .footer-nav {
+    margin-right: 0;
+  }
+
+  .footer-info {
+    flex-basis: 310px;
+  }
+
+  .footer-nav {
+    flex-basis: 120px;
+  }
+
+  .footer-socials,
+  .footer-nav-list {
+    gap: 20px;
+  }
+
+  .footer-form {
+    flex-basis: 292px;
+    gap: 16px;
+  }
+
+  .footer-bottom {
+    margin-top: 50px;
+  }
+}
+
+/* ==================== Desktop 1440 ==================== */
+
+@media screen and (min-width: 1440px) {
+  .footer {
+    max-width: 1440px;
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 483px 177px 288px 292px;
   }
 }

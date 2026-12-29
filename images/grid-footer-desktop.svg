@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1440"
+  height="331"
+  viewBox="0 0 1440 331"
+  preserveAspectRatio="none">
+  <path
+    d="M144 0V331 M432 0V331 M720 0V331 M1008 0V331 M1296 0V331
+    M0 108H1440 M0 286H1440"
+    fill="none"
+    stroke="#fff"
+    stroke-opacity=".1"
+    stroke-dasharray="5 5"
+  />
+</svg>

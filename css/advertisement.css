@@ -17,13 +17,11 @@
 .advertisement-wrapper {
   display: flex;
   justify-content: center;
-
   width: 100%;
 }
 
 .advertisement-text {
   flex-shrink: 0;
-
   width: max-content;
 
   font-weight: 400;
@@ -60,13 +58,13 @@
     max-width: 1280px;
     height: 112px;
     margin-bottom: 150px;
-
     border-color: #1d1d1d;
   }
 
   .advertisement-text {
-    font-size: 59px;
+    font-size: 54px;
     line-height: 64px;
+    letter-spacing: -0.04em;
   }
 }
 
@@ -75,10 +73,5 @@
 @media screen and (min-width: 1440px) {
   .advertisement {
     max-width: 1440px;
-  }
-
-  .advertisement-wrapper {
-    justify-content: flex-start;
-    padding-left: 100px;
   }
 }

@@ -1,3 +1,5 @@
+/* ==================== Mobile ==================== */
+
 .about-us-title {
   margin-bottom: 40px;
   line-height: 32px;
@@ -34,7 +36,7 @@
   display: none;
 }
 
-/* Tablet */
+/* ==================== Tablet 768 ==================== */
 
 @media screen and (min-width: 768px) {
   .about-us-title {
@@ -68,5 +70,61 @@
     flex: 0 0 280px;
     font-size: 16px;
     line-height: 20px;
+  }
+}
+
+/* ==================== Desktop 1280 ==================== */
+
+@media screen and (min-width: 1280px) {
+  .about-us-content {
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .about-us-image-tablet {
+    flex: none;
+    width: 488px;
+    height: 260px;
+    background-color: #bea69e;
+  }
+
+  .about-us-description {
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .about-us-text {
+    flex-basis: 268px;
+  }
+
+  .about-us-text:last-child {
+    flex-basis: 264px;
+  }
+}
+
+/* ==================== Desktop 1440 ==================== */
+
+@media screen and (min-width: 1440px) {
+  .about-us-content {
+    gap: 50px;
+  }
+
+  .about-us-image-tablet {
+    width: 560px;
+    height: 240px;
+    object-position: center top;
+  }
+
+  .about-us-description {
+    gap: 40px;
+  }
+
+  .about-us-text {
+    flex-basis: 314px;
+  }
+
+  .about-us-text:last-child {
+    flex-basis: 276px;
   }
 }

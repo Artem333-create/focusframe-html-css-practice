@@ -1,68 +1,79 @@
-# Focus.Frame — каркас сайту
+# 📸 Focus.Frame 2.0
 
-Структура файлів за зразком `goit-markup-hw-06`: один `index.html`, папки `css`
-та `images`, `.prettierrc` і `.gitignore`. Старі домашні роботи не змінені.
+## 🇺🇦 Українська
 
-[Макет у Figma](https://www.figma.com/design/FWplOdFkWkbVV3JTJCfTTt/FocusFrame-2.0--Copy---Copy-?node-id=34-96)
+**Focus.Frame** — адаптивний односторінковий вебсайт школи фотографії, створений
+для особистої практики та закріплення знань під час навчання на курсі Fullstack
+Bootcamp у GoIT.
 
-## Що вже підготовлено
+Проєкт реалізований за готовим макетом Figma з використанням підходу Mobile
+First, сучасної типографіки та інтерактивних елементів.
 
-- HTML усіх секцій із заголовками, текстами, списками, формами та класами.
-- Окрема розмітка мобільного меню після футера.
-- Підключення DM Sans, modern-normalize і `css/main.css`.
-- Імпорти CSS секцій через `main.css`, як у домашці.
-- Базові скидання стилів у `common.css`.
-- Навчальний SVG-спрайт і тимчасова картинка для місць фотографій.
-- Налаштування Prettier скопійовані з домашки.
+### 🔗 Посилання
 
-## Де писати стилі
+- 🎨
+  [Макет у Figma](https://www.figma.com/design/FWplOdFkWkbVV3JTJCfTTt/FocusFrame-2.0--Copy---Copy-?node-id=0-1)
+- 💻
+  [Репозиторій GitHub](https://github.com/Artem333-create/focusframe-html-css-practice)
 
-| Частина сторінки                              | Файл                    |
-| --------------------------------------------- | ----------------------- |
-| Імпорти стилів                                | `css/main.css`          |
-| Загальні правила, контейнер, спільні класи    | `css/common.css`        |
-| Шапка сайту                                   | `css/header.css`        |
-| Головний екран                                | `css/hero.css`          |
-| Рядок Master your photography skills with us! | `css/advertisement.css` |
-| About Us                                      | `css/about-us.css`      |
-| Our Courses                                   | `css/our-courses.css`   |
-| Our Mentors                                   | `css/our-mentors.css`   |
-| Sign Up                                       | `css/sign-up.css`       |
-| Reviews                                       | `css/reviews.css`       |
-| Футер                                         | `css/footer.css`        |
-| Мобільне меню                                 | `css/mobile-menu.css`   |
+### 🛠️ Технології
 
-## Як відкрити
+- HTML5, CSS3, JavaScript
+- Flexbox, CSS Grid
+- Mobile First, Media Queries
+- SVG, Google Fonts, Modern Normalize
+- Git, GitHub, Figma
 
-1. У VS Code обери **File → Open Folder** і папку `FocusFrame`.
-2. Відкрий `index.html`.
-3. Для перегляду скористайся **Open with Live Server**, якщо розширення
-   встановлене. Встановлювати пакети npm не потрібно.
+### 📱 Адаптивність
 
-## Що потрібно доробити
+- Mobile — 375px
+- Tablet — 768px
+- Desktop — 1280px, 1440px
 
-Це HTML-каркас для самостійної верстки, а не готовий зовнішній вигляд із Figma.
-У CSS секцій залишені підказки; розміри, відступи, розташування елементів і
-адаптивність ще потрібно написати.
+### 🤖 Використання ШІ
 
-Експортуй фотографії з Figma у `images`, зміни `src` відповідних `<img>` і додай
-`srcset` для версій 1x/2x. Зараз усі фотографії посилаються на
-`images/placeholder.svg`: файл існує, тому зламаних зображень немає. Розміри
-зображень у HTML — стартові атрибути, їх потрібно звірити під час верстки.
+Під час розробки проєкту я використовував ChatGPT як допоміжний інструмент для
+навчання, пошуку рішень, виправлення помилок та вдосконалення коду.
 
-Потрібні фото: головний фотограф, три студенти, камера About Us, чотири ментори,
-об'єктив і камера Sign Up, два автори відгуків, камера мобільного меню.
-SVG-іконки — заготовки, а не точний експорт із макета.
+---
 
-Кнопки Send, Go та керування мобільним меню поки не мають JavaScript. Для Send і
-Go навмисно вказано `type="button"`, щоб каркас не надсилав дані. Після
-додавання обробників форм зміни їх на `type="submit"` і налаштуй валідацію.
+## 🇬🇧 English
 
-Посилання соцмереж ведуть на головні сторінки сервісів. Політика
-конфіденційності й оферта позначені як місця для майбутніх документів. Контакти,
-текст про Promodo і рік у футері залишені як у навчальному макеті; перед
-публікацією заміни їх справжніми.
+**Focus.Frame** is a responsive photography school website created for personal
+practice during my Fullstack Bootcamp studies at GoIT.
 
-Підхід до адаптивності: Mobile First, планшет від 768px, десктоп від 1280px,
-широкий десктоп від 1440px. У Figma також є мобільний макет 375px; врахуй вузькі
-екрани від 320px під час верстки.
+The project was implemented based on an existing Figma design using the Mobile
+First approach, modern typography, and interactive elements.
+
+### 🔗 Links
+
+- 🎨
+  [Figma Design](https://www.figma.com/design/FWplOdFkWkbVV3JTJCfTTt/FocusFrame-2.0--Copy---Copy-?node-id=0-1)
+- 💻
+  [GitHub Repository](https://github.com/Artem333-create/focusframe-html-css-practice)
+
+### 🛠️ Technologies
+
+- HTML5, CSS3, JavaScript
+- Flexbox, CSS Grid
+- Mobile First, Media Queries
+- SVG, Google Fonts, Modern Normalize
+- Git, GitHub, Figma
+
+### 📱 Responsive Design
+
+- Mobile — 375px
+- Tablet — 768px
+- Desktop — 1280px, 1440px
+
+### 🤖 AI Assistance
+
+During development, I used ChatGPT as a supporting tool for learning, exploring
+solutions, debugging, and improving code quality.
+
+---
+
+### 👨‍💻 Author
+
+[Artem](https://github.com/Artem333-create) — Fullstack Developer Student at
+GoIT.

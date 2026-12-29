@@ -1,3 +1,5 @@
+/* ==================== Mobile ==================== */
+
 .sign-up-content {
   width: 100%;
 }
@@ -26,10 +28,13 @@
 .sign-up-textarea {
   display: block;
   width: 100%;
+
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 12px;
+
   background-color: transparent;
   color: #ffffff;
+
   font-size: 14px;
   line-height: 1.29;
 }
@@ -63,10 +68,13 @@
   margin-top: 32px;
   min-height: 48px;
   padding: 14px 20px;
+
   border: none;
   border-radius: 12px;
+
   background-color: #ffffff;
   color: #121212;
+
   font-weight: 700;
   font-size: 16px;
   line-height: 1.25;
@@ -92,7 +100,7 @@
   display: none;
 }
 
-/* Tablet */
+/* ==================== Tablet 768 ==================== */
 
 @media screen and (min-width: 768px) {
   .sign-up-content {
@@ -145,5 +153,76 @@
     margin-top: 20px;
     font-size: 14px;
     line-height: 18px;
+  }
+}
+
+/* ==================== Desktop 1280 ==================== */
+
+@media screen and (min-width: 1280px) {
+  .sign-up-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .sign-up-textarea {
+    height: 120px;
+  }
+
+  .sign-up-images {
+    display: grid;
+    grid-template-columns: 180px 340px;
+    align-items: end;
+    gap: 20px;
+  }
+
+  .sign-up-images::before,
+  .sign-up-images::after {
+    content: '';
+    grid-row: 1;
+    border-radius: 1000px;
+  }
+
+  .sign-up-images::before {
+    grid-column: 1;
+    height: 288px;
+    background-color: #bea69e;
+  }
+
+  .sign-up-images::after {
+    grid-column: 2;
+    height: 540px;
+    background-color: #1d1d1d;
+  }
+
+  .sign-up-lens-image,
+  .sign-up-camera-image {
+    grid-row: 1;
+    justify-self: center;
+    z-index: 1;
+
+    max-width: none;
+    height: auto;
+  }
+
+  .sign-up-lens-image {
+    grid-column: 1;
+    width: 215px;
+    margin-bottom: 21px;
+    transform: translateX(-30px);
+  }
+
+  .sign-up-camera-image {
+    grid-column: 2;
+    width: 254px;
+    margin-bottom: 88px;
+  }
+}
+
+/* ==================== Desktop 1440 ==================== */
+
+@media screen and (min-width: 1440px) {
+  .sign-up-images {
+    grid-template-columns: 190px 350px;
   }
 }

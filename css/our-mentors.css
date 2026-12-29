@@ -1,3 +1,5 @@
+/* ==================== Mobile ==================== */
+
 .our-mentors-list {
   display: flex;
   flex-direction: column;
@@ -13,12 +15,14 @@
   width: 180px;
   height: 180px;
   margin: 0 auto 16px;
+
   border-radius: 50%;
   object-fit: cover;
 }
 
 .our-mentors-name {
   margin-bottom: 4px;
+
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
@@ -32,7 +36,7 @@
   letter-spacing: -0.02em;
 }
 
-/* Tablet */
+/* ==================== Tablet 768 ==================== */
 
 @media screen and (min-width: 768px) {
   .our-mentors-list {
@@ -40,6 +44,7 @@
     flex-wrap: wrap;
     align-items: flex-start;
     gap: 93px 100px;
+
     max-width: 488px;
     margin: 0 auto;
   }
@@ -57,5 +62,29 @@
   .our-mentors-experience {
     font-size: 14px;
     line-height: 18px;
+  }
+}
+
+/* ==================== Desktop 1280 ==================== */
+
+@media screen and (min-width: 1280px) {
+  .our-mentors-list {
+    max-width: none;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 93px;
+  }
+
+  .our-mentors-item {
+    flex: 0 0 auto;
+    min-width: 180px;
+  }
+}
+
+/* ==================== Desktop 1440 ==================== */
+
+@media screen and (min-width: 1440px) {
+  .our-mentors-list {
+    gap: 100px;
   }
 }
