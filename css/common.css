@@ -40,6 +40,10 @@ a {
   text-decoration: none;
 }
 
+svg {
+  display: block;
+}
+
 img {
   display: block;
   max-width: 100%;

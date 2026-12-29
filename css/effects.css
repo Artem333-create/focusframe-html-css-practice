@@ -43,7 +43,7 @@ html {
   transition: background-color var(--effects-duration) ease;
 }
 
-.our-courses-link > img {
+.our-courses-link > svg {
   transition: filter var(--effects-duration) ease;
 }
 
@@ -70,8 +70,8 @@ html {
   background-color: #bea69e;
 }
 
-.our-courses-link:hover > img,
-.our-courses-link:focus-visible > img {
+.our-courses-link:hover > svg,
+.our-courses-link:focus-visible > svg {
   filter: brightness(0) invert(1);
 }
 
