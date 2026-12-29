@@ -49,12 +49,6 @@ html {
 
 /* Основні кнопки */
 
-.header-sign-up,
-.sign-up-button {
-  background-color: #ffffff;
-  color: #121212;
-}
-
 .header-sign-up:hover,
 .header-sign-up:focus-visible,
 .sign-up-button:hover,

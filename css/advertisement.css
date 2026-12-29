@@ -22,7 +22,6 @@
 
 .advertisement-text {
   flex-shrink: 0;
-  width: max-content;
 
   font-weight: 400;
   font-size: 28px;

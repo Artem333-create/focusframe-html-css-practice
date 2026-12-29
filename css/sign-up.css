@@ -57,13 +57,6 @@
   opacity: 1;
 }
 
-.sign-up-input:focus,
-.sign-up-textarea:focus {
-  border-color: #bea69e;
-  outline: 2px solid #bea69e;
-  outline-offset: 2px;
-}
-
 .sign-up-button {
   margin-top: 32px;
   min-height: 48px;
@@ -79,10 +72,6 @@
   font-size: 16px;
   line-height: 1.25;
   text-transform: uppercase;
-}
-
-.sign-up-button:hover {
-  background-color: #bea69e;
 }
 
 .sign-up-policy {
@@ -105,10 +94,6 @@
 @media screen and (min-width: 768px) {
   .sign-up-content {
     max-width: 480px;
-  }
-
-  .sign-up-title {
-    margin-bottom: 20px;
   }
 
   .sign-up-text {

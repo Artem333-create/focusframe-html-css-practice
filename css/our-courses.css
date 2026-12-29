@@ -57,11 +57,6 @@
   color: rgba(255, 255, 255, 0.5);
 }
 
-.our-courses-link:hover {
-  background-color: #bea69e;
-  color: #121212;
-}
-
 .our-courses-subtitle {
   max-width: 220px;
 

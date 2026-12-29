@@ -1,5 +1,5 @@
 .header {
-  padding: 20px 0 0;
+  padding-top: 20px;
 }
 
 .header-container {
@@ -42,11 +42,6 @@
   color: #bea69e;
 }
 
-.header-camera-icon,
-.menu-toggle-icon {
-  display: block;
-}
-
 .menu-toggle {
   display: flex;
   align-items: center;
@@ -65,8 +60,7 @@
 @media screen and (min-width: 768px) {
   .header-frame {
     min-height: 60px;
-    padding-right: 19px;
-    padding-left: 19px;
+    padding: 0 19px;
   }
 
   .nav {

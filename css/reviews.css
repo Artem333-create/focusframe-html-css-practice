@@ -93,7 +93,7 @@
   }
 
   .reviews-name {
-    line-height: 28px;
+    line-height: 1.4;
     letter-spacing: 0;
   }
 
@@ -117,7 +117,7 @@
 
   .reviews-text {
     font-size: 16px;
-    line-height: 20px;
+    line-height: 1.25;
   }
 }
 

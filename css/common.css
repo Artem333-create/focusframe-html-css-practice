@@ -1,3 +1,4 @@
+/* ==================== Mobile ==================== */
 *,
 *::before,
 *::after {
@@ -116,7 +117,7 @@ address {
   white-space: nowrap;
 }
 
-/* Tablet */
+/* ==================== Tablet 768 ==================== */
 
 @media screen and (min-width: 768px) {
   body {
@@ -140,7 +141,7 @@ address {
   .section-title {
     margin-bottom: 50px;
     font-size: 48px;
-    line-height: 54px;
+    line-height: 1.125;
   }
 }
 

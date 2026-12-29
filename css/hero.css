@@ -55,7 +55,6 @@
 .hero-students-list {
   display: flex;
   width: 100%;
-  margin-bottom: 0;
 }
 
 .hero-students-item + .hero-students-item {
@@ -140,7 +139,6 @@
 .hero-image {
   width: 100%;
   max-width: 259px;
-  height: auto;
   margin: 34px auto 0;
 
   object-fit: contain;
