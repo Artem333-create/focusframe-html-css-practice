@@ -15,6 +15,8 @@ First, сучасної типографіки та інтерактивних �
   [Макет у Figma](https://www.figma.com/design/FWplOdFkWkbVV3JTJCfTTt/FocusFrame-2.0--Copy---Copy-?node-id=0-1)
 - 💻
   [Репозиторій GitHub](https://github.com/Artem333-create/focusframe-html-css-practice)
+- 🌐
+  [Переглянути сайт](https://artem333-create.github.io/focusframe-html-css-practice/)
 
 ### 🛠️ Технології
 
@@ -51,6 +53,8 @@ First approach, modern typography, and interactive elements.
   [Figma Design](https://www.figma.com/design/FWplOdFkWkbVV3JTJCfTTt/FocusFrame-2.0--Copy---Copy-?node-id=0-1)
 - 💻
   [GitHub Repository](https://github.com/Artem333-create/focusframe-html-css-practice)
+- 🌐
+  [Live Demo](https://artem333-create.github.io/focusframe-html-css-practice/)
 
 ### 🛠️ Technologies
 
